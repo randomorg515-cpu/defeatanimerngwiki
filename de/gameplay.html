@@ -1,0 +1,226 @@
+<!doctype html>
+<html lang="de-DE" data-langue="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Gameplay · Defeat Anime RNG Simulator</title>
+<meta name="description" content="Build-Simulator, Team-Builder und Wiki für Defeat Anime RNG (Fanseite, inoffiziell).">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Defeat Anime RNG">
+<meta property="og:title" content="Gameplay · Defeat Anime RNG Simulator">
+<meta property="og:description" content="Build-Simulator, Team-Builder und Wiki für Defeat Anime RNG (Fanseite, inoffiziell).">
+<meta property="og:url" content="https://defeatanimerngwiki.netlify.app/de/gameplay.html">
+<meta property="og:image" content="https://defeatanimerngwiki.netlify.app/commun/apercu.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:locale" content="de_DE">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#b45309">
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="manifest" href="../manifest.webmanifest">
+<link rel="icon" type="image/png" sizes="192x192" href="../commun/icone-192.png">
+<link rel="apple-touch-icon" href="../commun/icone-180.png">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="DA RNG Wiki">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@500;600;700&family=Inter:wght@400;500;600;700&display=swap">
+<link rel="stylesheet" href="../commun/style.css">
+<link rel="alternate" hreflang="fr-FR" href="../fr/gameplay.html">
+<link rel="alternate" hreflang="en-US" href="../en/gameplay.html">
+<link rel="alternate" hreflang="es-ES" href="../es/gameplay.html">
+<link rel="alternate" hreflang="pt-BR" href="../br/gameplay.html">
+<link rel="alternate" hreflang="pt-PT" href="../pt/gameplay.html">
+<link rel="alternate" hreflang="de-DE" href="../de/gameplay.html">
+<link rel="alternate" hreflang="ru-RU" href="../ru/gameplay.html">
+</head>
+<body>
+<header class="top">
+  <div class="wrap">
+    <div class="marque"><b>Defeat Anime RNG Simulator</b><span>Update 15 · Sandbox</span></div>
+    <div class="recherche-site" id="recherche-site" role="search">
+      <button type="button" class="rs-bouton" id="rs-bouton" aria-label="Auf der Website suchen"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg></button>
+      <label class="sr" for="rs-champ">Auf der Website suchen</label>
+      <input id="rs-champ" type="search" placeholder="Suche eine Einheit, ein Item…" autocomplete="off" spellcheck="false" role="combobox" aria-expanded="false" aria-controls="rs-liste" aria-autocomplete="list">
+      <div class="liste-choix rs-liste" id="rs-liste" role="listbox" aria-label="Ergebnisse" hidden></div>
+    </div>
+    <details class="langue" id="langue">
+      <summary><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.5 2.6 3.8 5.6 3.8 9s-1.3 6.4-3.8 9c-2.5-2.6-3.8-5.6-3.8-9S9.5 5.6 12 3z"/></svg><span class="sr">Sprache: </span><span id="langue-code">FR</span><svg class="chevron" viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M2.5 4.5 6 8l3.5-3.5"/></svg></summary>
+      <div class="langue-menu" id="langue-menu"></div>
+    </details>
+    <nav class="onglets" aria-label="Wiki-Seiten">
+      <div class="menu-groupe"><button type="button" class="menu-btn" aria-expanded="false" aria-controls="menu-0">Tools<svg class="chevron" viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M2.5 4.5 6 8l3.5-3.5"/></svg></button><div class="menu-liste" id="menu-0"><a href="index.html">Simulator</a><a href="team.html">Team-Builder</a><a href="collection.html">Meine Einheiten</a><a href="valeurs.html">Value list und Trade</a></div></div>
+      <div class="menu-groupe"><button type="button" class="menu-btn" aria-expanded="false" aria-controls="menu-1">Einheiten<svg class="chevron" viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M2.5 4.5 6 8l3.5-3.5"/></svg></button><div class="menu-liste" id="menu-1"><a href="units.html">Alle Einheiten</a><a href="tierlist.html">Index und Tierlist</a><a href="tiers.html">Tierlist nach Modus</a><a href="traits.html">Traits</a><a href="mutations.html">Mutationen</a></div></div>
+      <div class="menu-groupe"><button type="button" class="menu-btn" aria-expanded="false" aria-controls="menu-2">Items<svg class="chevron" viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M2.5 4.5 6 8l3.5-3.5"/></svg></button><div class="menu-liste" id="menu-2"><a href="gear.html">Items und Accessoires</a><a href="gear.html#caisses">Kisten und Kapseln</a><a href="boutiques.html">Shops und Pässe</a></div></div>
+      <div class="menu-groupe"><button type="button" class="menu-btn" aria-expanded="false" aria-controls="menu-3">Welt<svg class="chevron" viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M2.5 4.5 6 8l3.5-3.5"/></svg></button><div class="menu-liste" id="menu-3"><a href="world.html#zones">Zonen</a><a href="world.html#raids">Raids</a><a href="world.html#world-raid">World Raid</a><a href="world.html#element-tower">Element Tower</a><a href="world.html#tour-infinie">Infinite Tower</a><a href="world.html#defis">Herausforderungen</a><a href="world.html#quetes">Quests</a><a href="world.html#codes">Codes</a></div></div>
+      <div class="menu-groupe ici"><button type="button" class="menu-btn" aria-expanded="false" aria-controls="menu-4">Fortschritt<svg class="chevron" viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M2.5 4.5 6 8l3.5-3.5"/></svg></button><div class="menu-liste" id="menu-4"><a href="gameplay.html" aria-current="page">Spielregeln</a><a href="tree.html">Skilltree</a><a href="prestige.html">Prestiges</a></div></div>
+      <a class="menu-seul" href="news.html">Neuigkeiten</a>
+    </nav>
+  </div>
+</header>
+
+<main class="wrap">
+
+<section id="vue-gameplay">
+  <div class="vue-tete">
+    <h2>So funktioniert das Spiel</h2>
+    <p>Die Spielregeln einfach erklärt: Beschwörungen, Schaden, Krits, Fähigkeits-Cooldowns, Elemente, Effekte auf Gegner, Kontrolleffekte, Wetter und Offline-Gewinne. Die Zahlen stammen aus dem Spiel (Update 15).</p>
+    <nav class="sommaire" aria-label="Auf dieser Seite">
+      <a href="#invocations">Beschwörungen</a><a href="#stats">Stats</a><a href="#crits">Krits</a><a href="#recharge">Cooldown</a><a href="#boss">Boss, Ausweichen, Zielwahl</a><a href="#elements">Elemente</a><a href="#effets">Effekte</a><a href="#cc">CC Lockout</a><a href="#meteo">Wetter</a><a href="#hors-ligne">Offline</a><a href="#ennemis">Gegner</a><a href="#synergies">Synergien und Bindungen</a>
+    </nav>
+  </div>
+
+  <div class="section" id="invocations">
+    <h3>Beschwörungen</h3>
+    <ul class="etapes">
+      <li id="gp-chance"></li>
+      <li>Pity: Wenn du zu viele Rolls ohne eine hohe Seltenheit machst, gibt sie dir der nächste Roll (oder etwas Besseres).</li>
+      <li>Die Garantie wird nur verbraucht, wenn sie dir die Einheit wirklich gibt. Wenn du sie vorher durch Glück bekommst, startet dein Zähler nicht wieder bei 0.</li>
+    </ul>
+    <h4>Die Wishlist</h4>
+    <ul class="etapes">
+      <li>Für die Seltenheiten Secret, Divine und Cosmic kannst du 5 Einheiten wählen (alle 5 Plätze müssen belegt sein, sonst bleibt die Seltenheit leer).</li>
+      <li>Wenn du eine Einheit dieser Seltenheit beschwörst, wird sie mit 50 % Chance durch eine deiner 5 Einheiten ersetzt, zufällig gewählt. Jede davon bekommt also bei jeder Beschwörung ihrer Seltenheit 10 % Chance dazu.</li>
+      <li>Nur Einheiten, die man noch beschwören kann, dürfen in die Wishlist.</li>
+    </ul>
+    <div id="gp-wishlist"></div>
+    <div class="tuiles" id="gp-pitie"></div>
+    <p class="aide">Auch Traits haben ihre eigene Pity: siehe Seite Traits.</p>
+  </div>
+
+  <div class="section" id="stats">
+    <h3>Die Stats einer Einheit</h3>
+    <ul class="etapes">
+      <li><b>DMG</b> – der Schaden eines Basisangriffs.</li>
+      <li><b>SPA</b> – die Anzahl der Sekunden zwischen 2 Angriffen. Weniger SPA = mehr Angriffe = mehr Schaden.</li>
+      <li><b>DPS</b> – beides zusammen, ungefähr der Schaden, den die Einheit pro Sekunde macht.</li>
+      <li>Jede Einheit macht Schaden vom Typ <b>Physisch</b> oder <b>Magisch</b>. Manche Zonen sind gegen einen Typ resistent: Ein Team des anderen Typs schneidet dort besser ab.</li>
+      <li>Der Schaden geht vom Basis-DMG aus. Zuerst multiplizieren ihn die Sterne, dann multiplizieren ihn Trait, Mutation und Accessoires noch weiter: Ein Bonus ist also auf einer starken Einheit mehr wert.</li>
+      <li>Das Upgrade <b>Unit Damage</b> gibt allen Einheiten bis zu +5 %. Synergien, Team-Boosts und Passive kommen noch dazu, wenn sie aktiv sind.</li>
+      <li>Tempo: Ein Trait mit negativem SPA, eine Tempo-Mutation und der Hauptstat <b>Cooldown</b> der Accessoires senken den SPA. Sie multiplizieren sich miteinander.</li>
+    </ul>
+  </div>
+
+  <div class="section" id="crits">
+    <h3>Kritische Treffer</h3>
+    <ul class="etapes">
+      <li>Krit-Chance: Jede Einheit startet mit <b>10 %</b>. Alles andere <b>wird addiert</b> – das Upgrade Crit Chance (bis zu +5 %), der Trait, die Mutation, der Nebenstat <b>Crit Chance</b> der Accessoires (5 bis 15 %) und die Buffs anderer Einheiten.</li>
+      <li>Für jeden Angriff wird nur einmal gewürfelt. Manche Zonen machen Krits schwerer (Dungeon: −20 %), manche Einheiten treffen in bestimmten Momenten immer kritisch, und das <b>Berserker-Set</b> verhindert jeden Krit (dafür mehr Schaden).</li>
+      <li>Krit-Schaden: Ein Krit macht <b>+25 %</b> als Grundwert. Der Krit-Schaden des Traits, der Hauptstat <b>Crit Damage</b> der Accessoires und die Buffs anderer Einheiten <b>werden addiert</b>.</li>
+      <li>Beispiel: Ein Trait mit +50 % Krit-Schaden macht Krits mit <b>×1,75</b> (1 + 25 % + 50 %).</li>
+      <li>Die Krit-Schaden-Mutationen (Genius, Blossom) <b>multiplizieren</b> den ganzen Krit noch zusätzlich.</li>
+    </ul>
+  </div>
+
+  <div class="section" id="recharge">
+    <h3>Fähigkeits-Cooldown</h3>
+    <ul class="etapes">
+      <li>Alles, was den Cooldown einer Fähigkeit verkürzt, <b>wird addiert</b> – das Ability Haste des Traits und der Nebenstat <b>Ability CD</b> der Accessoires. Zusammen lassen sie den Cooldown um höchstens <b>50 %</b> sinken.</li>
+      <li>Die Mutationen <b>Honored</b> (15 %) und <b>Astral</b> (10 %) zählen nicht zu dieser Grenze: Sie kommen noch dazu. Ein Cooldown kann also um höchstens <b>65 %</b> sinken.</li>
+      <li>Manche Zonen verlängern alle Cooldowns (Red Gate: +20 %). Schalte <b>Auto Ability</b> ein, damit deine Einheiten ihre Fähigkeit einsetzen, sobald sie bereit ist.</li>
+    </ul>
+  </div>
+
+  <div class="section" id="boss">
+    <h3>Boss, Ausweichen, Resistenzen und Zielwahl</h3>
+    <ul class="etapes">
+      <li>Manche Traits machen mehr Schaden gegen Gegner der Klasse <b>Boss</b> (Awakened: +35 %). Das zählt nur bei Bossen, nach den Krits. Das Pirate-Set gibt noch +10 % dazu.</li>
+      <li>In manchen Zonen können Gegner einem Basisangriff <b>ausweichen</b> – der Treffer bewirkt dann nichts, und das Spiel zeigt „Dodged“ an. Den meisten Fähigkeiten kann man nicht ausweichen, und ein zum Schweigen gebrachter Gegner (Silenced) weicht nicht mehr aus.</li>
+      <li>Manche Zonen sind resistent gegen Schaden vom Typ <b>Physisch</b> oder <b>Magisch</b> – Treffer dieses Typs machen weniger Schaden. Ein Team des anderen Typs schneidet besser ab.</li>
+      <li>Jede platzierte Einheit hat eine Einstellung <b>Target</b> in ihrem Infofenster im Spiel. Sie bleibt für diese Einheit gespeichert.</li>
+      <li>Eine Einheit greift keinen Gegner an, der durch Treffer, die schon unterwegs sind, sowieso stirbt: So verschwenden mehrere Einheiten ihre Angriffe nicht auf denselben Gegner.</li>
+    </ul>
+  </div>
+
+  <div class="section" id="elements">
+    <h3>Elemente</h3>
+    <p id="gp-elements-txt"></p>
+    <div class="tableau"><table>
+      <thead><tr><th>Element</th><th>Schlägt</th><th>Einheiten</th></tr></thead>
+      <tbody id="gp-elements"></tbody>
+    </table></div>
+  </div>
+
+  <div class="section" id="effets">
+    <h3>Effekte auf Gegner</h3>
+    <ul class="etapes">
+      <li><b>Bewegung</b> (verlangsamen, betäuben, einfrieren…): Wenn ein Gegner mehrere davon hat, zählt nur der stärkste. Zwei Verlangsamungen stapeln sich nicht.</li>
+      <li><b>Schaden über Zeit</b> (Verbrennung, Blutung, Gift…): ein bisschen Schaden bei jedem Tick, eine Zeit lang. Der Trait Hollow macht ihn 50 % stärker.</li>
+      <li><b>Verstärker</b> – der Gegner nimmt mehr Schaden. Er kann <b>nur einen gleichzeitig haben</b> – der zuerst gesetzte bleibt, und ein anderer kann erst gesetzt werden, wenn er weg ist. Derselbe Verstärker, von einer anderen Einheit gesetzt, wirkt trotzdem.</li>
+      <li><b>Markierung</b> – bewirkt allein nichts. Die Einheit, die sie gesetzt hat (oder ihr Team), nutzt sie: Lies ihre Fähigkeit und ihre Passive.</li>
+    </ul>
+    <div id="gp-effets"></div>
+  </div>
+
+  <div class="section" id="cc">
+    <h3>CC Lockout: Warum ein Gegner nicht für immer betäubt bleibt</h3>
+    <ul class="etapes">
+      <li>Ein Kontrolleffekt (CC) ist alles, was einen Gegner stoppt oder zurückdrängt. Wichtig beim <b>Hard CC</b>: Danach ist der Gegner eine Zeit lang <b>gesperrt</b> – dieselbe Art von Kontrolleffekt kann ihn dann nicht mehr treffen.</li>
+      <li>Die Sperrzeit beginnt, wenn der Kontrolleffekt <b>endet</b>. In dieser Zeit wirkt ein Kontrolleffekt aus dieser Gruppe nicht, aber der Rest des Angriffs (Schaden, andere Effekte) trifft trotzdem.</li>
+      <li>Es gibt 3 getrennte Sperren, jede blockiert nur ihre eigene Gruppe.</li>
+    </ul>
+    <div id="gp-cc"></div>
+  </div>
+
+  <div class="section" id="meteo">
+    <h3>Wetter</h3>
+    <p>Ein Wetter beginnt alle <b>15 Minuten</b> (zur vollen Stunde und zu Minute 15, 30 und 45), auf allen Servern gleich, und dauert <b>5 Minuten</b>. Es gibt dem ganzen Server einen Boost und kann eigene Mutationen bringen: Sie werden vor dem normalen Roll für Gold / Diamond gewürfelt, bei jeder Einheit, die du beschwörst.</p>
+    <div class="tableau"><table>
+      <thead><tr><th>Wetter</th><th>Chance</th><th>Boosts</th><th>Mutationen (Chance pro Roll)</th></tr></thead>
+      <tbody id="gp-meteo"></tbody>
+    </table></div>
+  </div>
+
+  <div class="section" id="hors-ligne">
+    <h3>Offline-Gewinne</h3>
+    <p id="gp-hors-ligne"></p>
+  </div>
+
+  <div class="section" id="ennemis">
+    <h3>Die Gegner</h3>
+    <ul class="etapes">
+      <li>Es gibt 3 Gegnerklassen: <b>Basic</b>, <b>Elite</b> und <b>Boss</b>. Elites und Bosse haben viel mehr HP und geben mehr.</li>
+      <li id="gp-or"></li>
+      <li>Manche Zonenregeln betreffen nur eine Klasse: Bosse mit mehr HP, schnellere Elites… Alle Regeln findest du auf der Seite Welt.</li>
+    </ul>
+  </div>
+
+  <div class="section" id="synergies">
+    <h3>Synergien und Bindungen</h3>
+    <ul class="etapes">
+      <li>Jede Einheit hat einen oder mehrere <b>Tags</b> (ihre Familie). Eine <b>Synergie</b> wird aktiv, wenn genug <b>verschiedene</b> Einheiten mit demselben Tag in deiner Basis platziert sind, meistens 3. Zwei Kopien derselben Einheit zählen nur einmal.</li>
+      <li>Jede Einheit bekommt ihren eigenen Effekt aus der Synergie: Manche teilen denselben, andere haben einen eigenen.</li>
+      <li>Eine <b>Bindung</b> (Bond) wird aktiv, wenn der dazugehörige Partner auch platziert ist. Jeder der beiden hat seinen eigenen Effekt.</li>
+      <li>Im Infofenster einer Einheit im Spiel wird die Bedingung einer Synergie oder Bindung grün, wenn sie erfüllt ist. Alle Familien findest du auf der Seite Index.</li>
+    </ul>
+  </div>
+</section>
+
+<div class="pied">
+  <span>Quellen: offizielle Zahlen des Spiels (Einheiten, Fähigkeiten, Traits, Mutationen, Items, Zonen, Raids, Chancen, Pity, Upgrades, DPS-Berechnung), offizielles Trello (wo man die Einheiten findet, Bilder), Spieler der Community (Tier-List, Tipps).</span>
+  <span>Aktualisiert am 29. November 2026 (Update 15).</span>
+  <span>Der angezeigte DPS wurde mit 8 echten, im Spiel platzierten Einheiten getestet: dieselbe Zahl wie im Spiel.</span>
+  <span>Fan-Seite, nicht offiziell. Sie steht in keiner Verbindung zu den Machern von Defeat Anime RNG oder zu Roblox.</span>
+  <span>Auf dem Handy: Füge die Website zu deinem Startbildschirm hinzu (Browser-Menü oder Teilen-Button und dann „Zum Home-Bildschirm“). Sie öffnet sich dann wie eine App, sogar ohne Internet. <button type="button" class="btn petit" id="btn-installer" hidden>Website installieren</button></span>
+</div>
+</main>
+
+<div class="voile" id="voile" hidden><div class="fenetre" role="dialog" aria-modal="true" aria-labelledby="fen-titre" id="fenetre"></div></div>
+
+<script src="../donnees/persos.js"></script>
+<script src="../donnees/jeu.js"></script>
+<script src="textes.js"></script>
+<script src="../commun/js/1_langue.js"></script>
+<script src="../commun/js/2_regles.js"></script>
+<script src="../commun/js/3_calcul.js"></script>
+<script src="../commun/js/4_interface.js"></script>
+<script src="../commun/js/5_fiche.js"></script>
+<script src="../commun/js/6_boosts.js"></script>
+<script src="../commun/js/7_partage.js"></script>
+<script src="../commun/js/8_team.js"></script>
+<script src="../commun/js/8_recherche.js"></script>
+<script src="../commun/pages/gameplay.js"></script>
+<script src="../commun/js/9_demarrage.js"></script>
+</body>
+</html>

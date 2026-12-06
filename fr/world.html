@@ -1,0 +1,183 @@
+<!doctype html>
+<html lang="fr-FR" data-langue="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Zones, raids et tours · Simulateur Defeat Anime RNG</title>
+<meta name="description" content="Simulateur de build, créateur de team et wiki de Defeat Anime RNG (site de fan, non officiel).">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Defeat Anime RNG">
+<meta property="og:title" content="Zones, raids et tours · Simulateur Defeat Anime RNG">
+<meta property="og:description" content="Simulateur de build, créateur de team et wiki de Defeat Anime RNG (site de fan, non officiel).">
+<meta property="og:url" content="https://defeatanimerngwiki.netlify.app/fr/world.html">
+<meta property="og:image" content="https://defeatanimerngwiki.netlify.app/commun/apercu.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:locale" content="fr_FR">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#b45309">
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="manifest" href="../manifest.webmanifest">
+<link rel="icon" type="image/png" sizes="192x192" href="../commun/icone-192.png">
+<link rel="apple-touch-icon" href="../commun/icone-180.png">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="DA RNG Wiki">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@500;600;700&family=Inter:wght@400;500;600;700&display=swap">
+<link rel="stylesheet" href="../commun/style.css">
+<link rel="alternate" hreflang="fr-FR" href="../fr/world.html">
+<link rel="alternate" hreflang="en-US" href="../en/world.html">
+<link rel="alternate" hreflang="es-ES" href="../es/world.html">
+<link rel="alternate" hreflang="pt-BR" href="../br/world.html">
+<link rel="alternate" hreflang="pt-PT" href="../pt/world.html">
+<link rel="alternate" hreflang="de-DE" href="../de/world.html">
+<link rel="alternate" hreflang="ru-RU" href="../ru/world.html">
+</head>
+<body>
+<header class="top">
+  <div class="wrap">
+    <div class="marque"><b>Simulateur Defeat Anime RNG</b><span>Update 15 · bac à sable</span></div>
+    <div class="recherche-site" id="recherche-site" role="search">
+      <button type="button" class="rs-bouton" id="rs-bouton" aria-label="Chercher dans le site"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg></button>
+      <label class="sr" for="rs-champ">Chercher dans le site</label>
+      <input id="rs-champ" type="search" placeholder="Chercher un perso, un objet…" autocomplete="off" spellcheck="false" role="combobox" aria-expanded="false" aria-controls="rs-liste" aria-autocomplete="list">
+      <div class="liste-choix rs-liste" id="rs-liste" role="listbox" aria-label="Résultats" hidden></div>
+    </div>
+    <details class="langue" id="langue">
+      <summary><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.5 2.6 3.8 5.6 3.8 9s-1.3 6.4-3.8 9c-2.5-2.6-3.8-5.6-3.8-9S9.5 5.6 12 3z"/></svg><span class="sr">Langue : </span><span id="langue-code">FR</span><svg class="chevron" viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M2.5 4.5 6 8l3.5-3.5"/></svg></summary>
+      <div class="langue-menu" id="langue-menu"></div>
+    </details>
+    <nav class="onglets" aria-label="Pages du wiki">
+      <div class="menu-groupe"><button type="button" class="menu-btn" aria-expanded="false" aria-controls="menu-0">Outils<svg class="chevron" viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M2.5 4.5 6 8l3.5-3.5"/></svg></button><div class="menu-liste" id="menu-0"><a href="index.html">Simulateur</a><a href="team.html">Créateur de team</a><a href="collection.html">Mes persos</a><a href="valeurs.html">Value list et trade</a></div></div>
+      <div class="menu-groupe"><button type="button" class="menu-btn" aria-expanded="false" aria-controls="menu-1">Persos<svg class="chevron" viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M2.5 4.5 6 8l3.5-3.5"/></svg></button><div class="menu-liste" id="menu-1"><a href="units.html">Tous les persos</a><a href="tierlist.html">Index et tier list</a><a href="tiers.html">Tier list par mode</a><a href="traits.html">Traits</a><a href="mutations.html">Mutations</a></div></div>
+      <div class="menu-groupe"><button type="button" class="menu-btn" aria-expanded="false" aria-controls="menu-2">Objets<svg class="chevron" viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M2.5 4.5 6 8l3.5-3.5"/></svg></button><div class="menu-liste" id="menu-2"><a href="gear.html">Objets et accessoires</a><a href="gear.html#caisses">Caisses et capsules</a><a href="boutiques.html">Boutiques et passes</a></div></div>
+      <div class="menu-groupe ici"><button type="button" class="menu-btn" aria-expanded="false" aria-controls="menu-3">Monde<svg class="chevron" viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M2.5 4.5 6 8l3.5-3.5"/></svg></button><div class="menu-liste" id="menu-3"><a href="world.html#zones">Zones</a><a href="world.html#raids">Raids</a><a href="world.html#world-raid">World Raid</a><a href="world.html#element-tower">Element Tower</a><a href="world.html#tour-infinie">Tour infinie</a><a href="world.html#defis">Défis</a><a href="world.html#quetes">Quêtes</a><a href="world.html#codes">Codes</a></div></div>
+      <div class="menu-groupe"><button type="button" class="menu-btn" aria-expanded="false" aria-controls="menu-4">Progression<svg class="chevron" viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M2.5 4.5 6 8l3.5-3.5"/></svg></button><div class="menu-liste" id="menu-4"><a href="gameplay.html">Règles du jeu</a><a href="tree.html">Arbre de compétences</a><a href="prestige.html">Prestiges</a></div></div>
+      <a class="menu-seul" href="news.html">Nouveautés</a>
+    </nav>
+  </div>
+</header>
+
+<main class="wrap">
+
+<section id="vue-monde">
+  <div class="vue-tete">
+    <h2>Zones, raids et tours</h2>
+    <p>Où farmer, ce que donne chaque zone et chaque raid, les tours, les défis, les quêtes et les codes. Tous les chiffres viennent du jeu (Update 15).</p>
+    <nav class="sommaire" aria-label="Sur cette page">
+      <a href="#codes">Codes</a><a href="#zones">Zones</a><a href="#raids">Raids</a><a href="#world-raid">World Raid</a><a href="#element-tower">Element Tower</a><a href="#tour-infinie">Tour infinie</a><a href="boutiques.html#guilde">Guilde</a><a href="#defis">Défis</a><a href="#quetes">Quêtes</a><a href="#cadeaux">Cadeaux du jour</a>
+    </nav>
+  </div>
+
+  <div class="section" id="codes">
+    <h3>Codes actifs</h3>
+    <p>Tape un code dans le menu Codes du jeu. Un code ne marche qu'une fois par compte.</p>
+    <div class="codes" id="monde-codes"></div>
+  </div>
+
+  <div class="section" id="zones">
+    <h3>Les 26 zones</h3>
+    <p>Chaque zone a une règle spéciale (le « gimmick ») qui change ses ennemis ou tes persos, et son propre butin. Le prix se paye en or pour ouvrir la zone. Les zones du monde 2 s'ouvrent avec des kills dans la zone d'avant.</p>
+    <p class="aide">Or par kill : ce que donne un ennemi normal. Un Elite donne ×3 et un Boss ×8. « Hors ligne ×3 » : la zone donne 3 fois plus d'or et d'XP pendant que tu n'es pas là.</p>
+    <div class="tableau"><table>
+      <thead><tr><th>Zone</th><th>Pour l'ouvrir</th><th>Règle spéciale</th><th>Butin (chance par kill)</th><th>Or par kill</th></tr></thead>
+      <tbody id="monde-zones"></tbody>
+    </table></div>
+  </div>
+
+  <div class="section" id="raids">
+    <h3>Raids</h3>
+    <p>Un raid se joue à plusieurs. Chaque difficulté a son butin : plus c'est dur, meilleures sont les chances.</p>
+    <div id="monde-raids"></div>
+    <h3>Boutiques des raids</h3>
+    <p>Chaque raid donne sa monnaie (RC Cells, Blood Vial, Shadow Energy). Le stock revient chaque semaine.</p>
+    <div class="tableau"><table>
+      <thead><tr><th>Objet</th><th>Type</th><th>Prix</th><th>Stock par semaine</th></tr></thead>
+      <tbody id="monde-boutique"></tbody>
+    </table></div>
+  </div>
+
+  <div class="section" id="world-raid">
+    <h3>World Raid : Night City</h3>
+    <div id="monde-worldraid"></div>
+  </div>
+
+  <div class="section" id="element-tower">
+    <h3>Element Tower</h3>
+    <div id="monde-tour"></div>
+    <h4>Quelle tour est ouverte ?</h4>
+    <p>Chaque jour, une seule tour est ouverte. Le dimanche, les 6 sont ouvertes. Le jour change à minuit UTC (1 h du matin en France l'hiver).</p>
+    <div class="tableau"><table>
+      <thead><tr><th>Jour</th><th>Tours ouvertes</th></tr></thead>
+      <tbody id="monde-element-jours"></tbody>
+    </table></div>
+  </div>
+
+  <div class="section" id="tour-infinie">
+    <h3>Tour infinie : saisons</h3>
+    <div id="monde-saison"></div>
+    <h4>Persos de la Tour infinie, selon l'étage</h4>
+    <p>Ces persos ne tombent que dans la Tour infinie, chacun sur ses étages.</p>
+    <div class="tableau"><table>
+      <thead><tr><th>Perso</th><th>Étages</th></tr></thead>
+      <tbody id="monde-tour-persos"></tbody>
+    </table></div>
+    <h4>Objets de la Tour infinie</h4>
+    <div class="tableau"><table>
+      <thead><tr><th>Objet</th><th>Chance</th><th>Étages</th></tr></thead>
+      <tbody id="monde-tour-objets"></tbody>
+    </table></div>
+    <p class="aide">Source : le Trello officiel du jeu.</p>
+  </div>
+
+  <div class="section" id="defis">
+    <h3>Défis</h3>
+    <p>Un défi te met dans une zone avec des malus tirés au hasard. Finis-le à temps pour gagner les récompenses.</p>
+    <div class="grille-defis" id="monde-defis"></div>
+  </div>
+
+  <div class="section" id="quetes">
+    <h3>Quêtes</h3>
+    <p>Les quêtes du jour reviennent toutes les 24 h, celles de la semaine tous les 7 jours.</p>
+    <div class="tableau"><table>
+      <thead><tr><th>Quête</th><th>Quand</th><th>Récompense</th></tr></thead>
+      <tbody id="monde-quetes"></tbody>
+    </table></div>
+  </div>
+
+  <div class="section" id="cadeaux">
+    <h3>Cadeaux du jour</h3>
+    <p>Connecte-toi chaque jour pour avoir le cadeau suivant.</p>
+    <div class="jours" id="monde-quotidien"></div>
+  </div>
+</section>
+
+<div class="pied">
+  <span>Sources : chiffres officiels du jeu (persos, capacités, traits, mutations, objets, zones, raids, chances, pitié, améliorations, calcul du DPS), Trello officiel (où trouver les persos, images), joueurs de la communauté (tier list, conseils).</span>
+  <span>Mis à jour le 29 novembre 2026 (Update 15).</span>
+  <span>Le DPS affiché a été testé sur 8 vrais persos posés dans le jeu : même chiffre que le jeu.</span>
+  <span>Site de fan, non officiel. Il n'est pas lié aux créateurs de Defeat Anime RNG ni à Roblox.</span>
+  <span>Sur téléphone, ajoute le site à ton écran d'accueil (menu du navigateur, ou bouton Partager puis « Sur l'écran d'accueil ») : il s'ouvre comme une appli, même sans internet. <button type="button" class="btn petit" id="btn-installer" hidden>Installer le site</button></span>
+</div>
+</main>
+
+<div class="voile" id="voile" hidden><div class="fenetre" role="dialog" aria-modal="true" aria-labelledby="fen-titre" id="fenetre"></div></div>
+
+<script src="../donnees/persos.js"></script>
+<script src="../donnees/jeu.js"></script>
+<script src="jeu_fr.js"></script>
+<script src="../commun/js/1_langue.js"></script>
+<script src="../commun/js/2_regles.js"></script>
+<script src="../commun/js/3_calcul.js"></script>
+<script src="../commun/js/4_interface.js"></script>
+<script src="../commun/js/5_fiche.js"></script>
+<script src="../commun/js/6_boosts.js"></script>
+<script src="../commun/js/7_partage.js"></script>
+<script src="../commun/js/8_team.js"></script>
+<script src="../commun/js/8_recherche.js"></script>
+<script src="../commun/pages/world.js"></script>
+<script src="../commun/js/9_demarrage.js"></script>
+</body>
+</html>

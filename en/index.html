@@ -1,0 +1,224 @@
+<!doctype html>
+<html lang="en-US" data-langue="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Build simulator · Defeat Anime RNG Simulator</title>
+<meta name="description" content="Build simulator, team builder and wiki for Defeat Anime RNG (fan site, unofficial).">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Defeat Anime RNG">
+<meta property="og:title" content="Build simulator · Defeat Anime RNG Simulator">
+<meta property="og:description" content="Build simulator, team builder and wiki for Defeat Anime RNG (fan site, unofficial).">
+<meta property="og:url" content="https://defeatanimerngwiki.netlify.app/en/index.html">
+<meta property="og:image" content="https://defeatanimerngwiki.netlify.app/commun/apercu.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:locale" content="en_US">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#b45309">
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="manifest" href="../manifest.webmanifest">
+<link rel="icon" type="image/png" sizes="192x192" href="../commun/icone-192.png">
+<link rel="apple-touch-icon" href="../commun/icone-180.png">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="DA RNG Wiki">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@500;600;700&family=Inter:wght@400;500;600;700&display=swap">
+<link rel="stylesheet" href="../commun/style.css">
+<link rel="alternate" hreflang="fr-FR" href="../fr/index.html">
+<link rel="alternate" hreflang="en-US" href="../en/index.html">
+<link rel="alternate" hreflang="es-ES" href="../es/index.html">
+<link rel="alternate" hreflang="pt-BR" href="../br/index.html">
+<link rel="alternate" hreflang="pt-PT" href="../pt/index.html">
+<link rel="alternate" hreflang="de-DE" href="../de/index.html">
+<link rel="alternate" hreflang="ru-RU" href="../ru/index.html">
+</head>
+<body>
+<header class="top">
+  <div class="wrap">
+    <div class="marque"><b>Defeat Anime RNG Simulator</b><span>Update 15 · sandbox</span></div>
+    <div class="recherche-site" id="recherche-site" role="search">
+      <button type="button" class="rs-bouton" id="rs-bouton" aria-label="Search the site"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg></button>
+      <label class="sr" for="rs-champ">Search the site</label>
+      <input id="rs-champ" type="search" placeholder="Search for a unit, an item…" autocomplete="off" spellcheck="false" role="combobox" aria-expanded="false" aria-controls="rs-liste" aria-autocomplete="list">
+      <div class="liste-choix rs-liste" id="rs-liste" role="listbox" aria-label="Results" hidden></div>
+    </div>
+    <details class="langue" id="langue">
+      <summary><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.5 2.6 3.8 5.6 3.8 9s-1.3 6.4-3.8 9c-2.5-2.6-3.8-5.6-3.8-9S9.5 5.6 12 3z"/></svg><span class="sr">Language: </span><span id="langue-code">FR</span><svg class="chevron" viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M2.5 4.5 6 8l3.5-3.5"/></svg></summary>
+      <div class="langue-menu" id="langue-menu"></div>
+    </details>
+    <nav class="onglets" aria-label="Wiki pages">
+      <div class="menu-groupe ici"><button type="button" class="menu-btn" aria-expanded="false" aria-controls="menu-0">Tools<svg class="chevron" viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M2.5 4.5 6 8l3.5-3.5"/></svg></button><div class="menu-liste" id="menu-0"><a href="index.html" aria-current="page">Simulator</a><a href="team.html">Team builder</a><a href="collection.html">My units</a><a href="valeurs.html">Value list and trade</a></div></div>
+      <div class="menu-groupe"><button type="button" class="menu-btn" aria-expanded="false" aria-controls="menu-1">Units<svg class="chevron" viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M2.5 4.5 6 8l3.5-3.5"/></svg></button><div class="menu-liste" id="menu-1"><a href="units.html">All units</a><a href="tierlist.html">Index and tier list</a><a href="tiers.html">Tier list by mode</a><a href="traits.html">Traits</a><a href="mutations.html">Mutations</a></div></div>
+      <div class="menu-groupe"><button type="button" class="menu-btn" aria-expanded="false" aria-controls="menu-2">Items<svg class="chevron" viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M2.5 4.5 6 8l3.5-3.5"/></svg></button><div class="menu-liste" id="menu-2"><a href="gear.html">Items and accessories</a><a href="gear.html#caisses">Crates and capsules</a><a href="boutiques.html">Shops and passes</a></div></div>
+      <div class="menu-groupe"><button type="button" class="menu-btn" aria-expanded="false" aria-controls="menu-3">World<svg class="chevron" viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M2.5 4.5 6 8l3.5-3.5"/></svg></button><div class="menu-liste" id="menu-3"><a href="world.html#zones">Zones</a><a href="world.html#raids">Raids</a><a href="world.html#world-raid">World Raid</a><a href="world.html#element-tower">Element Tower</a><a href="world.html#tour-infinie">Infinite Tower</a><a href="world.html#defis">Challenges</a><a href="world.html#quetes">Quests</a><a href="world.html#codes">Codes</a></div></div>
+      <div class="menu-groupe"><button type="button" class="menu-btn" aria-expanded="false" aria-controls="menu-4">Progression<svg class="chevron" viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M2.5 4.5 6 8l3.5-3.5"/></svg></button><div class="menu-liste" id="menu-4"><a href="gameplay.html">Game rules</a><a href="tree.html">Skill tree</a><a href="prestige.html">Prestiges</a></div></div>
+      <a class="menu-seul" href="news.html">What's new</a>
+    </nav>
+  </div>
+</header>
+
+<main class="wrap">
+
+<section id="vue-simulateur" data-vue-page="simulateur">
+  <div class="vue-tete">
+    <h2>Build simulator</h2>
+    <p>Pick a unit, then give it its stars, mutation, trait and accessories. The DPS updates right away. The numbers for traits, mutations and accessories come from the game's database.</p>
+  </div>
+  <div class="sim">
+    <div class="zone-perso colonne">
+      <div class="panneau">
+        <div class="chercheur">
+          <label class="champ" for="cherche-perso">Unit to test
+            <input id="cherche-perso" type="search" placeholder="Type a name: Asura, Ken, Mab…" autocomplete="off" role="combobox" aria-expanded="false" aria-controls="liste-perso">
+          </label>
+          <div class="liste-choix" id="liste-perso" role="listbox"></div>
+        </div>
+        <div id="fiche-perso" class="colonne"></div>
+      </div>
+    </div>
+
+    <div class="zone-build colonne">
+      <div class="panneau">
+        <h3>Stars <span class="aide" id="aide-etoiles"></span></h3>
+        <div class="segments" id="choix-etoiles" role="group" aria-label="Stars"></div>
+        <details class="pli prix-etoiles" id="prix-etoiles"><summary>ⓘ Star prices: duplicates and Star Shards</summary><div class="contenu" id="prix-etoiles-corps"></div></details>
+      </div>
+      <div class="panneau">
+        <h3>Mutation</h3>
+        <div class="mutations" id="choix-mutation" role="group" aria-label="Mutation"></div>
+        <p class="aide" id="aide-mutation"></p>
+      </div>
+      <div class="panneau">
+        <h3>Trait</h3>
+        <label class="champ" for="choix-trait">Unit's trait
+          <select id="choix-trait"></select>
+        </label>
+        <p class="aide" id="aide-trait"></p>
+      </div>
+      <div class="panneau">
+        <h3>Accessories</h3>
+        <div id="piece-haut"></div>
+        <div id="piece-bas"></div>
+        <div id="bonus-set" class="bonus-set"></div>
+        <div id="piece-special"></div>
+      </div>
+      <div class="panneau" id="panneau-boosts">
+        <h3>Combat boosts</h3>
+        <p class="aide">What changes during a fight: the unit's bar, its ability, its form, and the boosts from other units. The DPS updates by itself. The “Max DPS” in the rankings doesn't count them.</p>
+        <div id="boosts-perso" class="opts"></div>
+        <details class="pli" id="pli-soutiens">
+          <summary>Boosts from other units <span class="aide" id="nb-soutiens"></span></summary>
+          <div class="contenu"><p class="aide">Check the units placed with it. For an ability, check it as if it were cast.</p><div id="boosts-soutiens" class="opts"></div></div>
+        </details>
+        <ul class="liste-courte aide" id="boosts-comptes"></ul>
+      </div>
+      <div class="panneau">
+        <details class="pli" id="pli-creatif">
+          <summary>Creative mode: your own bonuses</summary>
+          <div class="contenu">
+            <p class="aide">Add bonuses that aren't in the simulator yet (a buff, a passive, a new update…). Leave at 0 to stay like the real game.</p>
+            <div class="grille4">
+              <label class="champ" for="libre-dmg">Damage +%<input id="libre-dmg" type="number" step="1" value="0"></label>
+              <label class="champ" for="libre-spd">Speed +%<input id="libre-spd" type="number" step="1" value="0"></label>
+              <label class="champ" for="libre-cc">Crit Chance +%<input id="libre-cc" type="number" step="1" value="0"></label>
+              <label class="champ" for="libre-cd">Crit Damage +%<input id="libre-cd" type="number" step="1" value="0"></label>
+            </div>
+            <p class="aide">Change the unit's base stats (if the game changed its numbers):</p>
+            <div class="grille2">
+              <label class="champ" for="base-dmg">Base damage (e.g. 1.7M)<input id="base-dmg" type="text" placeholder="from the game"></label>
+              <label class="champ" for="base-spa">Seconds between attacks<input id="base-spa" type="number" step="0.1" min="0.1" placeholder="from the game"></label>
+            </div>
+          </div>
+        </details>
+        <div class="ligne-btn">
+          <button class="btn prim" id="btn-max" type="button">Max build</button>
+          <button class="btn" id="btn-zero" type="button">Remove all</button>
+        </div>
+        <p class="aide">“Max build” tries every mutation from rolls, every trait, set and stat, and keeps the build that gives this unit the highest DPS.</p>
+      </div>
+    </div>
+
+    <div class="zone-res colonne">
+      <div class="panneau" id="panneau-res">
+        <div class="resultat-grand">
+          <span class="etiq">Displayed DPS</span>
+          <span class="valeur" id="res-dps">0</span>
+          <span class="sous">The DPS the game shows above the unit: average critical hits included, without passives or ally buffs.</span>
+        </div>
+        <div class="resultats-2">
+          <div class="res-mini"><span>In combat, at best</span><b id="res-combat">0</b></div>
+          <div class="res-mini"><span>Damage per hit</span><b id="res-coup">0</b></div>
+          <div class="res-mini"><span>Time between hits</span><b id="res-spa">0</b></div>
+          <div class="res-mini"><span>Crit: chance · crit damage</span><b id="res-crit">0</b></div>
+          <div class="res-mini"><span>Ability cooldown</span><b id="res-acd">0%</b></div>
+          <div class="res-mini"><span>Gain over the base unit</span><b id="res-gain">×1</b></div>
+          <div class="res-mini" id="res-sans-boite" hidden><span>Without the boosts</span><b id="res-sans">0</b></div>
+        </div>
+        <p class="rang" id="res-rang"></p>
+        <details class="pli">
+          <summary>The calculation, step by step</summary>
+          <div class="contenu">
+            <table class="detail"><tbody id="res-detail"></tbody></table>
+            <p class="aide" id="res-combat-note"></p>
+          </div>
+        </details>
+        <div class="jeu">
+          <span class="etiq">Compare with the game</span>
+          <p class="aide">Set up the unit like in your game, then type the DPS shown above it.</p>
+          <div class="ligne">
+            <input id="dps-jeu" type="text" placeholder="e.g. 19.9M" aria-label="DPS displayed in the game">
+          </div>
+          <p class="ecart" id="ecart-jeu"></p>
+          <span class="etiq">Your upgrades (Upgrades menu)</span>
+          <div class="grille2">
+            <label class="champ" for="niv-dmg">Unit Damage: level (0 to 10)<input id="niv-dmg" type="number" min="0" max="10" step="1" value="10"></label>
+            <label class="champ" for="niv-cc">Unit Crit Chance: level (0 to 5)<input id="niv-cc" type="number" min="0" max="5" step="1" value="5"></label>
+          </div>
+          <p class="aide">They count for all your units. Unit Damage: +0.5% damage per level. Unit Crit Chance: the menu shows +3% per level, but the displayed DPS only counts +1% crit chance per level (checked in the game).</p>
+        </div>
+        <div class="ligne-btn">
+          <button class="btn" id="btn-garder" type="button">Keep this build to compare</button>
+          <button class="btn" id="btn-lien" type="button">Copy the build link</button>
+        </div>
+      </div>
+      <div class="panneau" id="panneau-gardes">
+        <h3>Saved builds</h3>
+        <p class="aide">Keep a build, change what you want, then click “Compare”: you see both builds side by side. The % next to a saved build: its DPS compared to the current build.</p>
+        <div class="gardes" id="gardes"></div>
+        <div class="comparaison" id="comparaison" hidden></div>
+      </div>
+    </div>
+  </div>
+</section>
+<div class="barre-bas" id="barre-bas"><span id="barre-nom">—</span><b id="barre-dps">0</b></div>
+
+<div class="pied">
+  <span>Sources: official game numbers (units, abilities, traits, mutations, items, zones, raids, chances, pity, upgrades, DPS calculation), official Trello (where to find units, images), community players (tier list, tips).</span>
+  <span>Updated November 29, 2026 (Update 15).</span>
+  <span>The displayed DPS was tested on 8 real units placed in the game: same number as the game.</span>
+  <span>Fan site, unofficial. It is not affiliated with the creators of Defeat Anime RNG or with Roblox.</span>
+  <span>On a phone, add the site to your home screen (browser menu, or the Share button then “Add to Home Screen”): it opens like an app, even without internet. <button type="button" class="btn petit" id="btn-installer" hidden>Install the site</button></span>
+</div>
+</main>
+
+<div class="voile" id="voile" hidden><div class="fenetre" role="dialog" aria-modal="true" aria-labelledby="fen-titre" id="fenetre"></div></div>
+
+<script src="../donnees/persos.js"></script>
+<script src="../donnees/jeu.js"></script>
+<script src="textes.js"></script>
+<script src="../commun/js/1_langue.js"></script>
+<script src="../commun/js/2_regles.js"></script>
+<script src="../commun/js/3_calcul.js"></script>
+<script src="../commun/js/4_interface.js"></script>
+<script src="../commun/js/5_fiche.js"></script>
+<script src="../commun/js/6_boosts.js"></script>
+<script src="../commun/js/7_partage.js"></script>
+<script src="../commun/js/8_team.js"></script>
+<script src="../commun/js/8_recherche.js"></script>
+<script src="../commun/pages/index.js"></script>
+<script src="../commun/js/9_demarrage.js"></script>
+</body>
+</html>

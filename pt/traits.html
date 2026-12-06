@@ -1,0 +1,161 @@
+<!doctype html>
+<html lang="pt-PT" data-langue="pt">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Traits · Simulador de Defeat Anime RNG</title>
+<meta name="description" content="Simulador de build, criador de equipas e wiki de Defeat Anime RNG (site de fãs, não oficial).">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Defeat Anime RNG">
+<meta property="og:title" content="Traits · Simulador de Defeat Anime RNG">
+<meta property="og:description" content="Simulador de build, criador de equipas e wiki de Defeat Anime RNG (site de fãs, não oficial).">
+<meta property="og:url" content="https://defeatanimerngwiki.netlify.app/pt/traits.html">
+<meta property="og:image" content="https://defeatanimerngwiki.netlify.app/commun/apercu.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:locale" content="pt_PT">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#b45309">
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="manifest" href="../manifest.webmanifest">
+<link rel="icon" type="image/png" sizes="192x192" href="../commun/icone-192.png">
+<link rel="apple-touch-icon" href="../commun/icone-180.png">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="DA RNG Wiki">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@500;600;700&family=Inter:wght@400;500;600;700&display=swap">
+<link rel="stylesheet" href="../commun/style.css">
+<link rel="alternate" hreflang="fr-FR" href="../fr/traits.html">
+<link rel="alternate" hreflang="en-US" href="../en/traits.html">
+<link rel="alternate" hreflang="es-ES" href="../es/traits.html">
+<link rel="alternate" hreflang="pt-BR" href="../br/traits.html">
+<link rel="alternate" hreflang="pt-PT" href="../pt/traits.html">
+<link rel="alternate" hreflang="de-DE" href="../de/traits.html">
+<link rel="alternate" hreflang="ru-RU" href="../ru/traits.html">
+</head>
+<body>
+<header class="top">
+  <div class="wrap">
+    <div class="marque"><b>Simulador de Defeat Anime RNG</b><span>Update 15 · sandbox</span></div>
+    <div class="recherche-site" id="recherche-site" role="search">
+      <button type="button" class="rs-bouton" id="rs-bouton" aria-label="Pesquisar no site"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg></button>
+      <label class="sr" for="rs-champ">Pesquisar no site</label>
+      <input id="rs-champ" type="search" placeholder="Pesquisar uma unidade, um item…" autocomplete="off" spellcheck="false" role="combobox" aria-expanded="false" aria-controls="rs-liste" aria-autocomplete="list">
+      <div class="liste-choix rs-liste" id="rs-liste" role="listbox" aria-label="Resultados" hidden></div>
+    </div>
+    <details class="langue" id="langue">
+      <summary><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.5 2.6 3.8 5.6 3.8 9s-1.3 6.4-3.8 9c-2.5-2.6-3.8-5.6-3.8-9S9.5 5.6 12 3z"/></svg><span class="sr">Idioma: </span><span id="langue-code">FR</span><svg class="chevron" viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M2.5 4.5 6 8l3.5-3.5"/></svg></summary>
+      <div class="langue-menu" id="langue-menu"></div>
+    </details>
+    <nav class="onglets" aria-label="Páginas do wiki">
+      <div class="menu-groupe"><button type="button" class="menu-btn" aria-expanded="false" aria-controls="menu-0">Ferramentas<svg class="chevron" viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M2.5 4.5 6 8l3.5-3.5"/></svg></button><div class="menu-liste" id="menu-0"><a href="index.html">Simulador</a><a href="team.html">Criador de equipas</a><a href="collection.html">As minhas unidades</a><a href="valeurs.html">Value list e trade</a></div></div>
+      <div class="menu-groupe ici"><button type="button" class="menu-btn" aria-expanded="false" aria-controls="menu-1">Unidades<svg class="chevron" viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M2.5 4.5 6 8l3.5-3.5"/></svg></button><div class="menu-liste" id="menu-1"><a href="units.html">Todas as unidades</a><a href="tierlist.html">Índice e tier list</a><a href="tiers.html">Tier list por modo</a><a href="traits.html" aria-current="page">Traits</a><a href="mutations.html">Mutações</a></div></div>
+      <div class="menu-groupe"><button type="button" class="menu-btn" aria-expanded="false" aria-controls="menu-2">Itens<svg class="chevron" viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M2.5 4.5 6 8l3.5-3.5"/></svg></button><div class="menu-liste" id="menu-2"><a href="gear.html">Itens e acessórios</a><a href="gear.html#caisses">Caixas e cápsulas</a><a href="boutiques.html">Lojas e passes</a></div></div>
+      <div class="menu-groupe"><button type="button" class="menu-btn" aria-expanded="false" aria-controls="menu-3">Mundo<svg class="chevron" viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M2.5 4.5 6 8l3.5-3.5"/></svg></button><div class="menu-liste" id="menu-3"><a href="world.html#zones">Zonas</a><a href="world.html#raids">Raids</a><a href="world.html#world-raid">World Raid</a><a href="world.html#element-tower">Element Tower</a><a href="world.html#tour-infinie">Infinite Tower</a><a href="world.html#defis">Desafios</a><a href="world.html#quetes">Missões</a><a href="world.html#codes">Códigos</a></div></div>
+      <div class="menu-groupe"><button type="button" class="menu-btn" aria-expanded="false" aria-controls="menu-4">Progressão<svg class="chevron" viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M2.5 4.5 6 8l3.5-3.5"/></svg></button><div class="menu-liste" id="menu-4"><a href="gameplay.html">Regras do jogo</a><a href="tree.html">Árvore de melhorias</a><a href="prestige.html">Prestígios</a></div></div>
+      <a class="menu-seul" href="news.html">Novidades</a>
+    </nav>
+  </div>
+</header>
+
+<main class="wrap">
+
+<section id="vue-traits" data-vue-page="traits">
+  <div class="vue-tete">
+    <h2>Traits</h2>
+    <p>O roll do trait faz-se com Trait Shards. Números, probabilidades e pity lidos na base de dados do jogo.</p>
+  </div>
+  <div class="section">
+    <h3>Trait ou mutação: a diferença</h3>
+    <div class="tableau"><table>
+      <thead><tr><th></th><th>Trait</th><th>Mutação</th></tr></thead>
+      <tbody>
+        <tr><td><b>Como obter</b></td><td>Fazes tu próprio o roll com Trait Shards, quantas vezes quiseres.</td><td>Vem com a unidade no momento em que a invocas. O clima do momento altera as probabilidades.</td></tr>
+        <tr><td><b>Quantos</b></td><td>13: Instinct, Psychic, Berserker, Limitless, Hollow, Awakened, Midas, Blitz, Marksman, Assassin, Precise, Superior, Swift</td><td>8: Seraph, Genius, Honored, Angelic, Blossom, Astral, Diamond, Gold</td></tr>
+        <tr><td><b>O que dá</b></td><td>+ % de dano, velocidade, crítico, recarga da habilidade</td><td>Multiplica o dano (×1,5 a ×3), às vezes com um pequeno bónus</td></tr>
+      </tbody>
+    </table></div>
+    <p class="aide">Instinct, Psychic, Berserker… são traits, não mutações.</p>
+  </div>
+  <div class="section">
+    <div class="tableau"><table>
+      <thead><tr><th>Trait</th><th>Raridade</th><th>Probabilidade</th><th>Pity</th><th>O que dá</th><th>Ganho de DPS</th></tr></thead>
+      <tbody id="table-traits"></tbody>
+    </table></div>
+    <p class="aide">Pity: ao fim deste número de rolls, o jogo dá-te o trait. «Ganho de DPS»: numa unidade normal sem acessório (10% de crítico, 25% de dano crítico). «Tempo entre ataques» mais curto = a unidade ataca mais vezes.</p>
+  </div>
+  <div class="section" id="calcul-shards">
+    <h3>Quantos Trait Shards?</h3>
+    <p>Marca o trait que queres (ou vários: paras no primeiro que sair). O site calcula quantos rolls são precisos, com as probabilidades e o pity do jogo. Um roll custa 1 Trait Shard.</p>
+    <div class="sh-cibles" id="sh-cibles" role="group" aria-label="Traits desejados"></div>
+    <div class="grille3">
+      <label class="champ" for="sh-actuel">Trait atual da unidade<select id="sh-actuel"></select></label>
+      <label class="champ" for="sh-pitie">Rolls já feitos (pity)<input id="sh-pitie" type="number" min="0" step="1" value="0"></label>
+      <label class="champ" for="sh-n">Os teus Trait Shards<input id="sh-n" type="number" min="0" step="1" value="100"></label>
+    </div>
+    <div class="stats sh-res" id="sh-res" aria-live="polite"></div>
+    <p class="aide" id="sh-note"></p>
+    <p class="aide">As probabilidades não mudam com a tua sorte (luck), o clima ou as poções. O roll nunca volta a dar o trait que a unidade já tem: as outras probabilidades sobem um pouco, e isso está contado. Só os traits Secret e Mythic têm pity.</p>
+  </div>
+  <div class="section">
+    <h3>Como o jogo calcula o DPS apresentado</h3>
+    <ol class="etapes">
+      <li>Dano de um golpe = dano base × estrelas × trait × mutação × stats Dano × set × acessório especial × set Union / Emperor.</li>
+      <li>Tempo entre golpes = tempo base × trait × stats Cooldown, a dividir pela velocidade da mutação.</li>
+      <li>Probabilidade de crítico = 10% + a tua melhoria Unit Crit Chance + trait + mutação + stats Probabilidade de crítico. Um crítico faz (1 + 25% + dano crítico do trait e dos stats) × a mutação. O set Berserker corta os críticos.</li>
+      <li>DPS apresentado = dano ÷ tempo × média dos golpes críticos × a tua melhoria Unit Damage.</li>
+    </ol>
+    <p class="aide">É o mesmo cálculo do jogo. Testado em 8 unidades colocadas no jogo: o simulador acerta no número exato. Algumas unidades têm uma passiva que o jogo também conta neste número (por exemplo Joe (Act 4): ×1,15; Ken (Centipede): a sua Fome): para elas, o jogo mostra um pouco mais.</p>
+  </div>
+  <div class="section">
+    <h3>Como se faz o roll de um trait</h3>
+    <ul class="etapes">
+      <li>Cada roll custa Trait Shards.</li>
+      <li>As probabilidades da tabela são fixas: a tua sorte (luck), o clima e as poções não as alteram.</li>
+      <li>O roll nunca te volta a dar o trait que a tua unidade já tem: as probabilidades dos outros traits sobem um bocadinho.</li>
+      <li>O pity é contado para cada trait raro (Instinct, Psychic, Berserker, Limitless, Hollow, Awakened). Ao chegar ao número, o jogo dá-te o trait.</li>
+      <li>«Auto Stop»: marca os traits que queres manter. O jogo avisa-te antes de voltar a fazer roll a uma unidade que tenha um deles.</li>
+      <li>Cada unidade pode guardar um 2.º trait de reserva e trocá-lo pelo seu.</li>
+    </ul>
+    <p class="aide">Regras do jogo.</p>
+  </div>
+  <div class="section">
+    <h3>Os conselhos dos jogadores</h3>
+    <ul class="etapes">
+      <li>Para causar dano: Instinct, depois Psychic, depois Berserker.</li>
+      <li>Unidade que causa sobretudo dano ao longo do tempo (queimadura, sangramento): Hollow.</li>
+      <li>Unidade que vive da sua habilidade ativa: Limitless ou Psychic (−30% de recarga).</li>
+      <li>Se já não tens muitos Trait Shards: aponta pelo menos para Awakened.</li>
+    </ul>
+  </div>
+</section>
+
+<div class="pied">
+  <span>Fontes: números oficiais do jogo (unidades, habilidades, traits, mutações, itens, zonas, raids, probabilidades, pity, melhorias, cálculo do DPS), Trello oficial (onde encontrar as unidades, imagens), jogadores da comunidade (tier list, conselhos).</span>
+  <span>Atualizado a 29 de novembro de 2026 (Update 15).</span>
+  <span>O DPS apresentado foi testado em 8 unidades reais colocadas no jogo: o mesmo número que o jogo.</span>
+  <span>Site de fãs, não oficial. Não tem ligação aos criadores de Defeat Anime RNG nem ao Roblox.</span>
+  <span>No telemóvel, adiciona o site ao teu ecrã principal (menu do navegador, ou botão Partilhar e depois «Adicionar ao ecrã principal»): abre como uma aplicação, mesmo sem internet. <button type="button" class="btn petit" id="btn-installer" hidden>Instalar o site</button></span>
+</div>
+</main>
+
+<div class="voile" id="voile" hidden><div class="fenetre" role="dialog" aria-modal="true" aria-labelledby="fen-titre" id="fenetre"></div></div>
+
+<script src="../donnees/persos.js"></script>
+<script src="../donnees/jeu.js"></script>
+<script src="textes.js"></script>
+<script src="../commun/js/1_langue.js"></script>
+<script src="../commun/js/2_regles.js"></script>
+<script src="../commun/js/3_calcul.js"></script>
+<script src="../commun/js/4_interface.js"></script>
+<script src="../commun/js/5_fiche.js"></script>
+<script src="../commun/js/6_boosts.js"></script>
+<script src="../commun/js/7_partage.js"></script>
+<script src="../commun/js/8_team.js"></script>
+<script src="../commun/js/8_recherche.js"></script>
+<script src="../commun/pages/traits.js"></script>
+<script src="../commun/js/9_demarrage.js"></script>
+</body>
+</html>

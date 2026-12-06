@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Defeat Anime RNG · Simulator & wiki</title>
+<meta name="description" content="Build simulator, team builder and wiki for Defeat Anime RNG (fan site, unofficial).">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Defeat Anime RNG">
+<meta property="og:title" content="Defeat Anime RNG · Simulator &amp; wiki">
+<meta property="og:description" content="Build simulator, team builder and wiki for Defeat Anime RNG (fan site, unofficial).">
+<meta property="og:url" content="https://defeatanimerngwiki.netlify.app/">
+<meta property="og:image" content="https://defeatanimerngwiki.netlify.app/commun/apercu.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#b45309">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" type="image/png" sizes="192x192" href="commun/icone-192.png">
+<link rel="apple-touch-icon" href="commun/icone-180.png">
+<style>
+:root { --bg: #f6f7fb; --texte: #1b1e2b; --lien: #5b4bd6; }
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) { --bg: #0f1220; --texte: #e8eaf4; --lien: #a99bff; } }
+:root[data-theme="dark"] { --bg: #0f1220; --texte: #e8eaf4; --lien: #a99bff; }
+body { margin: 0; padding: 40px 16px; background: var(--bg); color: var(--texte); font: 16px/1.5 system-ui, sans-serif; }
+a { color: var(--lien); } ul { padding-left: 20px; }
+</style>
+<script>
+(function () {
+  var L = ["fr", "en", "es", "br", "pt", "de", "ru"];
+  var ANCIENS = {"simulateur": "index.html", "team": "team.html", "persos": "units.html", "index": "tierlist.html", "objets": "gear.html", "mutations": "mutations.html", "traits": "traits.html", "arbre": "tree.html", "prestiges": "prestige.html"};
+  function v(l) { l = String(l || "").slice(0, 2).toLowerCase(); return L.indexOf(l) >= 0 ? l : ""; }
+  var l = v((location.search.match(/[?&]lang=([a-zA-Z]{2})/) || [])[1]);
+  if (!l) { try { l = v(localStorage.getItem("dar-langue")); } catch (e) { /* stockage bloqué */ } }
+  if (!l) {
+    var n = navigator.languages && navigator.languages.length ? navigator.languages : [navigator.language || ""];
+    for (var i = 0; i < n.length && !l; i++) { var t = String(n[i] || "").toLowerCase(); l = /^pt-br/.test(t) ? "br" : /^pt/.test(t) ? "pt" : v(t); }
+  }
+  var h = (location.hash || "").replace("#", "");
+  location.replace((l || "en") + "/" + (ANCIENS[h] || "index.html"));
+})();
+</script>
+</head>
+<body>
+  <h1>Defeat Anime RNG</h1>
+  <ul>
+    <li><a href="fr/index.html" lang="fr-FR">Français</a></li>
+    <li><a href="en/index.html" lang="en-US">English</a></li>
+    <li><a href="es/index.html" lang="es-ES">Español</a></li>
+    <li><a href="br/index.html" lang="pt-BR">Português (Brasil)</a></li>
+    <li><a href="pt/index.html" lang="pt-PT">Português (Portugal)</a></li>
+    <li><a href="de/index.html" lang="de-DE">Deutsch</a></li>
+    <li><a href="ru/index.html" lang="ru-RU">Русский</a></li>
+  </ul>
+  <p>Fan site, unofficial.</p>
+</body>
+</html>

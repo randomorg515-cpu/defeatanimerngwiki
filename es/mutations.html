@@ -1,0 +1,146 @@
+<!doctype html>
+<html lang="es-ES" data-langue="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Mutaciones · Simulador de Defeat Anime RNG</title>
+<meta name="description" content="Simulador de build, creador de equipos y wiki de Defeat Anime RNG (sitio de fans, no oficial).">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Defeat Anime RNG">
+<meta property="og:title" content="Mutaciones · Simulador de Defeat Anime RNG">
+<meta property="og:description" content="Simulador de build, creador de equipos y wiki de Defeat Anime RNG (sitio de fans, no oficial).">
+<meta property="og:url" content="https://defeatanimerngwiki.netlify.app/es/mutations.html">
+<meta property="og:image" content="https://defeatanimerngwiki.netlify.app/commun/apercu.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:locale" content="es_ES">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#b45309">
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="manifest" href="../manifest.webmanifest">
+<link rel="icon" type="image/png" sizes="192x192" href="../commun/icone-192.png">
+<link rel="apple-touch-icon" href="../commun/icone-180.png">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="DA RNG Wiki">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@500;600;700&family=Inter:wght@400;500;600;700&display=swap">
+<link rel="stylesheet" href="../commun/style.css">
+<link rel="alternate" hreflang="fr-FR" href="../fr/mutations.html">
+<link rel="alternate" hreflang="en-US" href="../en/mutations.html">
+<link rel="alternate" hreflang="es-ES" href="../es/mutations.html">
+<link rel="alternate" hreflang="pt-BR" href="../br/mutations.html">
+<link rel="alternate" hreflang="pt-PT" href="../pt/mutations.html">
+<link rel="alternate" hreflang="de-DE" href="../de/mutations.html">
+<link rel="alternate" hreflang="ru-RU" href="../ru/mutations.html">
+</head>
+<body>
+<header class="top">
+  <div class="wrap">
+    <div class="marque"><b>Simulador de Defeat Anime RNG</b><span>Update 15 · zona de pruebas</span></div>
+    <div class="recherche-site" id="recherche-site" role="search">
+      <button type="button" class="rs-bouton" id="rs-bouton" aria-label="Buscar en el sitio"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg></button>
+      <label class="sr" for="rs-champ">Buscar en el sitio</label>
+      <input id="rs-champ" type="search" placeholder="Buscar una unidad, un objeto…" autocomplete="off" spellcheck="false" role="combobox" aria-expanded="false" aria-controls="rs-liste" aria-autocomplete="list">
+      <div class="liste-choix rs-liste" id="rs-liste" role="listbox" aria-label="Resultados" hidden></div>
+    </div>
+    <details class="langue" id="langue">
+      <summary><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.5 2.6 3.8 5.6 3.8 9s-1.3 6.4-3.8 9c-2.5-2.6-3.8-5.6-3.8-9S9.5 5.6 12 3z"/></svg><span class="sr">Idioma: </span><span id="langue-code">FR</span><svg class="chevron" viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M2.5 4.5 6 8l3.5-3.5"/></svg></summary>
+      <div class="langue-menu" id="langue-menu"></div>
+    </details>
+    <nav class="onglets" aria-label="Páginas de la wiki">
+      <div class="menu-groupe"><button type="button" class="menu-btn" aria-expanded="false" aria-controls="menu-0">Herramientas<svg class="chevron" viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M2.5 4.5 6 8l3.5-3.5"/></svg></button><div class="menu-liste" id="menu-0"><a href="index.html">Simulador</a><a href="team.html">Creador de equipos</a><a href="collection.html">Mis unidades</a><a href="valeurs.html">Value list y trade</a></div></div>
+      <div class="menu-groupe ici"><button type="button" class="menu-btn" aria-expanded="false" aria-controls="menu-1">Unidades<svg class="chevron" viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M2.5 4.5 6 8l3.5-3.5"/></svg></button><div class="menu-liste" id="menu-1"><a href="units.html">Todas las unidades</a><a href="tierlist.html">Índice y tier list</a><a href="tiers.html">Tier list por modo</a><a href="traits.html">Traits</a><a href="mutations.html" aria-current="page">Mutaciones</a></div></div>
+      <div class="menu-groupe"><button type="button" class="menu-btn" aria-expanded="false" aria-controls="menu-2">Objetos<svg class="chevron" viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M2.5 4.5 6 8l3.5-3.5"/></svg></button><div class="menu-liste" id="menu-2"><a href="gear.html">Objetos y accesorios</a><a href="gear.html#caisses">Cajas y cápsulas</a><a href="boutiques.html">Tiendas y pases</a></div></div>
+      <div class="menu-groupe"><button type="button" class="menu-btn" aria-expanded="false" aria-controls="menu-3">Mundo<svg class="chevron" viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M2.5 4.5 6 8l3.5-3.5"/></svg></button><div class="menu-liste" id="menu-3"><a href="world.html#zones">Zonas</a><a href="world.html#raids">Raids</a><a href="world.html#world-raid">World Raid</a><a href="world.html#element-tower">Element Tower</a><a href="world.html#tour-infinie">Infinite Tower</a><a href="world.html#defis">Desafíos</a><a href="world.html#quetes">Misiones</a><a href="world.html#codes">Códigos</a></div></div>
+      <div class="menu-groupe"><button type="button" class="menu-btn" aria-expanded="false" aria-controls="menu-4">Progresión<svg class="chevron" viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M2.5 4.5 6 8l3.5-3.5"/></svg></button><div class="menu-liste" id="menu-4"><a href="gameplay.html">Reglas del juego</a><a href="tree.html">Árbol de mejoras</a><a href="prestige.html">Prestigios</a></div></div>
+      <a class="menu-seul" href="news.html">Novedades</a>
+    </nav>
+  </div>
+</header>
+
+<main class="wrap">
+
+<section id="vue-mutations" data-vue-page="mutations">
+  <div class="vue-tete">
+    <h2>Mutaciones</h2>
+    <p>La mutación multiplica el daño de la unidad, y algunas añaden un bonus. Los climas dan las 6 mejores: una fuerte (×3) y una débil (×2,5) por clima. Cifras sacadas de la base de datos del juego.</p>
+  </div>
+  <div class="section">
+    <h3>Trait o mutación: la diferencia</h3>
+    <div class="tableau"><table>
+      <thead><tr><th></th><th>Trait</th><th>Mutación</th></tr></thead>
+      <tbody>
+        <tr><td><b>Cómo conseguirlo</b></td><td>Lo tiras tú mismo con Trait Shards, todas las veces que quieras.</td><td>Viene con la unidad en el momento en que la invocas. El clima del momento cambia las probabilidades.</td></tr>
+        <tr><td><b>Cuántos</b></td><td>13: Instinct, Psychic, Berserker, Limitless, Hollow, Awakened, Midas, Blitz, Marksman, Assassin, Precise, Superior, Swift</td><td>8: Seraph, Genius, Honored, Angelic, Blossom, Astral, Diamond, Gold</td></tr>
+        <tr><td><b>Qué da</b></td><td>+ % de daño, velocidad, crítico, enfriamiento de la habilidad</td><td>Multiplica el daño (×1,5 a ×3), a veces con un pequeño bonus</td></tr>
+      </tbody>
+    </table></div>
+    <p class="aide">Instinct, Psychic, Berserker… son traits, no mutaciones.</p>
+  </div>
+  <div class="section">
+    <div class="tableau"><table>
+      <thead><tr><th>Mutación</th><th>Daño</th><th>Bonus extra</th><th>Dónde conseguirlo</th><th>Buena para</th><th>Ganancia de DPS</th></tr></thead>
+      <tbody id="table-mutations"></tbody>
+    </table></div>
+    <p class="aide">«Ganancia de DPS»: en una unidad normal sin accesorios (10 % de crítico). En un build que ya tiene mucho crítico, Genius puede superar a Seraph: pruébalo en el Simulador.</p>
+  </div>
+  <div class="section">
+    <h3>Cómo se consigue una mutación</h3>
+    <ul class="etapes">
+      <li>Diamond (×2): 2,5 % de probabilidad, y Gold (×1,5): 5 %, en cualquier momento.</li>
+      <li>Durante un clima, pueden salir sus 2 mutaciones. Evangelion: Seraph / Angelic. Sakura: Genius / Blossom. Celestial: Honored / Astral. En el juego: 10 % para la fuerte, 15 % para la débil.</li>
+      <li>Dreamscape (clima raro): puede salir cualquier mutación de clima (10 % una fuerte al azar, 15 % una débil al azar).</li>
+      <li>También se consiguen en las tiendas de raid, los botines de raid y las tiendas de evento.</li>
+      <li>El gamepass «x2 Mutations» duplica las probabilidades de mutación de todas las unidades. En la Infinite Tower, la probabilidad de mutación de las unidades ganadas pasa del 40 % al 60 %.</li>
+    </ul>
+  </div>
+  <div class="section">
+    <h3>Lo que da cada clima</h3>
+    <div class="tableau"><table>
+      <thead><tr><th>Clima</th><th>Mutaciones</th><th>Bonus extra</th></tr></thead>
+      <tbody>
+        <tr><td><b>Evangelion</b></td><td>Seraph 10 % · Angelic 15 %</td><td>Oro ×2</td></tr>
+        <tr><td><b>Sakura</b></td><td>Genius 10 % · Blossom 15 %</td><td>Suerte (luck) ×2</td></tr>
+        <tr><td><b>Celestial</b></td><td>Honored 10 % · Astral 15 %</td><td>Tiradas ×1,25 más rápidas</td></tr>
+        <tr><td><b>Dreamscape</b><br><span class="aide">clima raro</span></td><td>Una fuerte al azar 10 % · una débil al azar 15 %</td><td>Oro ×2 · suerte ×2 · tiradas ×1,25 más rápidas</td></tr>
+      </tbody>
+    </table></div>
+    <p class="aide">Cifras del juego. Celestial: el juego anuncia «x1.25 Roll Speed» (un anuncio antiguo decía ×1,5).</p>
+  </div>
+  <div class="section">
+    <h3>Qué mutación para qué unidad</h3>
+    <p>Calculado para cada unidad con el motor del sitio: sus golpes, sus críticos, su habilidad, sus controles y sus boosts de equipo. La mejor opción cambia según el modo de juego. Cada unidad está en la fila de su mutación recomendada; su ficha también muestra las alternativas. Haz clic en un nombre para probarla.</p>
+    <div class="mut-mode-page" id="mut-mode"></div>
+    <div class="tier" id="tier-mutations"></div>
+  </div>
+</section>
+
+<div class="pied">
+  <span>Fuentes: cifras oficiales del juego (unidades, habilidades, traits, mutaciones, objetos, zonas, raids, probabilidades, pity, mejoras, cálculo del DPS), Trello oficial (dónde encontrar las unidades, imágenes), jugadores de la comunidad (tier list, consejos).</span>
+  <span>Actualizado el 29 de noviembre de 2026 (Update 15).</span>
+  <span>El DPS mostrado se probó con 8 unidades reales colocadas en el juego: la misma cifra que el juego.</span>
+  <span>Sitio de fans, no oficial. No está vinculado a los creadores de Defeat Anime RNG ni a Roblox.</span>
+  <span>En el teléfono, añade el sitio a tu pantalla de inicio (menú del navegador, o botón Compartir y luego «Añadir a pantalla de inicio»): se abre como una app, incluso sin internet. <button type="button" class="btn petit" id="btn-installer" hidden>Instalar el sitio</button></span>
+</div>
+</main>
+
+<div class="voile" id="voile" hidden><div class="fenetre" role="dialog" aria-modal="true" aria-labelledby="fen-titre" id="fenetre"></div></div>
+
+<script src="../donnees/persos.js"></script>
+<script src="../donnees/jeu.js"></script>
+<script src="textes.js"></script>
+<script src="../commun/js/1_langue.js"></script>
+<script src="../commun/js/2_regles.js"></script>
+<script src="../commun/js/3_calcul.js"></script>
+<script src="../commun/js/4_interface.js"></script>
+<script src="../commun/js/5_fiche.js"></script>
+<script src="../commun/js/6_boosts.js"></script>
+<script src="../commun/js/7_partage.js"></script>
+<script src="../commun/js/8_team.js"></script>
+<script src="../commun/js/8_recherche.js"></script>
+<script src="../commun/pages/mutations.js"></script>
+<script src="../commun/js/9_demarrage.js"></script>
+</body>
+</html>

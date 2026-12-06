@@ -1,0 +1,226 @@
+<!doctype html>
+<html lang="fr-FR" data-langue="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Gameplay · Simulateur Defeat Anime RNG</title>
+<meta name="description" content="Simulateur de build, créateur de team et wiki de Defeat Anime RNG (site de fan, non officiel).">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Defeat Anime RNG">
+<meta property="og:title" content="Gameplay · Simulateur Defeat Anime RNG">
+<meta property="og:description" content="Simulateur de build, créateur de team et wiki de Defeat Anime RNG (site de fan, non officiel).">
+<meta property="og:url" content="https://defeatanimerngwiki.netlify.app/fr/gameplay.html">
+<meta property="og:image" content="https://defeatanimerngwiki.netlify.app/commun/apercu.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:locale" content="fr_FR">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#b45309">
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="manifest" href="../manifest.webmanifest">
+<link rel="icon" type="image/png" sizes="192x192" href="../commun/icone-192.png">
+<link rel="apple-touch-icon" href="../commun/icone-180.png">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="DA RNG Wiki">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@500;600;700&family=Inter:wght@400;500;600;700&display=swap">
+<link rel="stylesheet" href="../commun/style.css">
+<link rel="alternate" hreflang="fr-FR" href="../fr/gameplay.html">
+<link rel="alternate" hreflang="en-US" href="../en/gameplay.html">
+<link rel="alternate" hreflang="es-ES" href="../es/gameplay.html">
+<link rel="alternate" hreflang="pt-BR" href="../br/gameplay.html">
+<link rel="alternate" hreflang="pt-PT" href="../pt/gameplay.html">
+<link rel="alternate" hreflang="de-DE" href="../de/gameplay.html">
+<link rel="alternate" hreflang="ru-RU" href="../ru/gameplay.html">
+</head>
+<body>
+<header class="top">
+  <div class="wrap">
+    <div class="marque"><b>Simulateur Defeat Anime RNG</b><span>Update 15 · bac à sable</span></div>
+    <div class="recherche-site" id="recherche-site" role="search">
+      <button type="button" class="rs-bouton" id="rs-bouton" aria-label="Chercher dans le site"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg></button>
+      <label class="sr" for="rs-champ">Chercher dans le site</label>
+      <input id="rs-champ" type="search" placeholder="Chercher un perso, un objet…" autocomplete="off" spellcheck="false" role="combobox" aria-expanded="false" aria-controls="rs-liste" aria-autocomplete="list">
+      <div class="liste-choix rs-liste" id="rs-liste" role="listbox" aria-label="Résultats" hidden></div>
+    </div>
+    <details class="langue" id="langue">
+      <summary><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.5 2.6 3.8 5.6 3.8 9s-1.3 6.4-3.8 9c-2.5-2.6-3.8-5.6-3.8-9S9.5 5.6 12 3z"/></svg><span class="sr">Langue : </span><span id="langue-code">FR</span><svg class="chevron" viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M2.5 4.5 6 8l3.5-3.5"/></svg></summary>
+      <div class="langue-menu" id="langue-menu"></div>
+    </details>
+    <nav class="onglets" aria-label="Pages du wiki">
+      <div class="menu-groupe"><button type="button" class="menu-btn" aria-expanded="false" aria-controls="menu-0">Outils<svg class="chevron" viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M2.5 4.5 6 8l3.5-3.5"/></svg></button><div class="menu-liste" id="menu-0"><a href="index.html">Simulateur</a><a href="team.html">Créateur de team</a><a href="collection.html">Mes persos</a><a href="valeurs.html">Value list et trade</a></div></div>
+      <div class="menu-groupe"><button type="button" class="menu-btn" aria-expanded="false" aria-controls="menu-1">Persos<svg class="chevron" viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M2.5 4.5 6 8l3.5-3.5"/></svg></button><div class="menu-liste" id="menu-1"><a href="units.html">Tous les persos</a><a href="tierlist.html">Index et tier list</a><a href="tiers.html">Tier list par mode</a><a href="traits.html">Traits</a><a href="mutations.html">Mutations</a></div></div>
+      <div class="menu-groupe"><button type="button" class="menu-btn" aria-expanded="false" aria-controls="menu-2">Objets<svg class="chevron" viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M2.5 4.5 6 8l3.5-3.5"/></svg></button><div class="menu-liste" id="menu-2"><a href="gear.html">Objets et accessoires</a><a href="gear.html#caisses">Caisses et capsules</a><a href="boutiques.html">Boutiques et passes</a></div></div>
+      <div class="menu-groupe"><button type="button" class="menu-btn" aria-expanded="false" aria-controls="menu-3">Monde<svg class="chevron" viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M2.5 4.5 6 8l3.5-3.5"/></svg></button><div class="menu-liste" id="menu-3"><a href="world.html#zones">Zones</a><a href="world.html#raids">Raids</a><a href="world.html#world-raid">World Raid</a><a href="world.html#element-tower">Element Tower</a><a href="world.html#tour-infinie">Tour infinie</a><a href="world.html#defis">Défis</a><a href="world.html#quetes">Quêtes</a><a href="world.html#codes">Codes</a></div></div>
+      <div class="menu-groupe ici"><button type="button" class="menu-btn" aria-expanded="false" aria-controls="menu-4">Progression<svg class="chevron" viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M2.5 4.5 6 8l3.5-3.5"/></svg></button><div class="menu-liste" id="menu-4"><a href="gameplay.html" aria-current="page">Règles du jeu</a><a href="tree.html">Arbre de compétences</a><a href="prestige.html">Prestiges</a></div></div>
+      <a class="menu-seul" href="news.html">Nouveautés</a>
+    </nav>
+  </div>
+</header>
+
+<main class="wrap">
+
+<section id="vue-gameplay">
+  <div class="vue-tete">
+    <h2>Comment marche le jeu</h2>
+    <p>Les règles du jeu expliquées simplement : invocations, dégâts, crits, recharge des capacités, éléments, effets sur les ennemis, contrôles, météo et gains hors ligne. Les chiffres viennent du jeu (Update 15).</p>
+    <nav class="sommaire" aria-label="Sur cette page">
+      <a href="#invocations">Invocations</a><a href="#stats">Stats</a><a href="#crits">Crits</a><a href="#recharge">Recharge</a><a href="#boss">Boss, esquive, ciblage</a><a href="#elements">Éléments</a><a href="#effets">Effets</a><a href="#cc">CC Lockout</a><a href="#meteo">Météo</a><a href="#hors-ligne">Hors ligne</a><a href="#ennemis">Ennemis</a><a href="#synergies">Synergies et liens</a>
+    </nav>
+  </div>
+
+  <div class="section" id="invocations">
+    <h3>Invocations</h3>
+    <ul class="etapes">
+      <li id="gp-chance"></li>
+      <li>Pitié : si tu fais trop de tirages sans une grande rareté, le tirage suivant te la donne (ou mieux).</li>
+      <li>La garantie est utilisée seulement quand elle te donne vraiment le perso. Si tu l'as avant par chance, ton compteur ne repart pas à 0.</li>
+    </ul>
+    <h4>La wishlist</h4>
+    <ul class="etapes">
+      <li>Pour les raretés Secret, Divine et Cosmic, tu peux choisir 5 persos (les 5 places doivent être remplies, sinon la rareté reste vide).</li>
+      <li>Quand tu invoques un perso de cette rareté, il y a 50 % de chance qu'il soit remplacé par un de tes 5 persos, pris au hasard. Chacun a donc 10 % de chance en plus à chaque invocation de sa rareté.</li>
+      <li>Seuls les persos qu'on peut encore invoquer peuvent aller dans la wishlist.</li>
+    </ul>
+    <div id="gp-wishlist"></div>
+    <div class="tuiles" id="gp-pitie"></div>
+    <p class="aide">Les traits ont aussi leur pitié : voir la page Traits.</p>
+  </div>
+
+  <div class="section" id="stats">
+    <h3>Les stats d'un perso</h3>
+    <ul class="etapes">
+      <li><b>DMG</b> : les dégâts d'une attaque de base.</li>
+      <li><b>SPA</b> : le nombre de secondes entre 2 attaques. Moins de SPA = plus d'attaques = plus de dégâts.</li>
+      <li><b>DPS</b> : les deux ensemble, à peu près les dégâts que le perso fait chaque seconde.</li>
+      <li>Chaque perso fait des dégâts <b>Physiques</b> ou <b>Magiques</b>. Certaines zones résistent à un type : une team de l'autre type y fait mieux.</li>
+      <li>Les dégâts partent du DMG de base. Les étoiles le multiplient d'abord, puis le trait, la mutation et les accessoires le multiplient encore : un bonus vaut donc plus sur un perso fort.</li>
+      <li>L'amélioration <b>Unit Damage</b> ajoute jusqu'à +5 % pour tous les persos. Les synergies, les boosts de team et les passifs viennent en plus quand ils sont actifs.</li>
+      <li>Vitesse : un trait avec un SPA négatif, une mutation de vitesse et la stat principale <b>Cooldown</b> des accessoires baissent le SPA. Ils se multiplient entre eux.</li>
+    </ul>
+  </div>
+
+  <div class="section" id="crits">
+    <h3>Coups critiques</h3>
+    <ul class="etapes">
+      <li>Chance de crit : chaque perso commence à <b>10 %</b>. Tout le reste <b>s'ajoute</b> : l'amélioration Crit Chance (jusqu'à +5 %), le trait, la mutation, la stat secondaire <b>Crit Chance</b> des accessoires (5 à 15 %) et les buffs des autres persos.</li>
+      <li>Chaque attaque tire une seule fois. Certaines zones rendent les crits plus durs (Dungeon : −20 %), certains persos critiquent toujours à certains moments, et le <b>set Berserker</b> empêche tout crit (pour plus de dégâts).</li>
+      <li>Dégâts crit : un crit fait <b>+25 %</b> au départ. Les dégâts crit du trait, la stat principale <b>Crit Damage</b> des accessoires et les buffs des autres persos <b>s'ajoutent</b>.</li>
+      <li>Exemple : un trait avec +50 % de dégâts crit fait des crits à <b>×1,75</b> (1 + 25 % + 50 %).</li>
+      <li>Les mutations de dégâts crit (Genius, Blossom) <b>multiplient</b> tout le crit en plus.</li>
+    </ul>
+  </div>
+
+  <div class="section" id="recharge">
+    <h3>Recharge des capacités</h3>
+    <ul class="etapes">
+      <li>Tout ce qui raccourcit la recharge d'une capacité <b>s'ajoute</b> : l'Ability Haste du trait et la stat secondaire <b>Ability CD</b> des accessoires. Ensemble, ils baissent la recharge de <b>50 %</b> au maximum.</li>
+      <li>Les mutations <b>Honored</b> (15 %) et <b>Astral</b> (10 %) ne comptent pas dans cette limite : elles viennent en plus. Une recharge peut donc baisser de <b>65 %</b> au maximum.</li>
+      <li>Certaines zones rallongent toutes les recharges (Red Gate : +20 %). Active <b>Auto Ability</b> pour que tes persos lancent leur capacité dès qu'elle est prête.</li>
+    </ul>
+  </div>
+
+  <div class="section" id="boss">
+    <h3>Boss, esquive, résistances et ciblage</h3>
+    <ul class="etapes">
+      <li>Certains traits font plus de dégâts aux ennemis <b>Boss</b> (Awakened : +35 %). Ça compte seulement sur les boss, après les crits. Le set Pirate ajoute +10 % en plus.</li>
+      <li>Dans certaines zones, les ennemis peuvent <b>esquiver</b> une attaque de base : le coup ne fait rien et le jeu écrit « Dodged ». La plupart des capacités ne peuvent pas être esquivées, et un ennemi réduit au silence (Silenced) n'esquive plus.</li>
+      <li>Certaines zones résistent aux dégâts <b>Physiques</b> ou <b>Magiques</b> : les coups de ce type font moins de dégâts. Une team de l'autre type fait mieux.</li>
+      <li>Chaque perso posé a un réglage <b>Target</b> dans sa fiche du jeu. Il est gardé sur ce perso.</li>
+      <li>Un perso ne tape pas un ennemi qui va déjà mourir des coups en route : plusieurs persos ne gaspillent pas leurs attaques sur le même ennemi.</li>
+    </ul>
+  </div>
+
+  <div class="section" id="elements">
+    <h3>Éléments</h3>
+    <p id="gp-elements-txt"></p>
+    <div class="tableau"><table>
+      <thead><tr><th>Élément</th><th>Bat</th><th>Persos</th></tr></thead>
+      <tbody id="gp-elements"></tbody>
+    </table></div>
+  </div>
+
+  <div class="section" id="effets">
+    <h3>Effets sur les ennemis</h3>
+    <ul class="etapes">
+      <li><b>Mouvement</b> (ralentit, étourdit, gèle…) : quand un ennemi en a plusieurs, seul le plus fort compte. Deux ralentissements ne se cumulent pas.</li>
+      <li><b>Dégâts dans le temps</b> (brûlure, saignement, poison…) : un peu de dégâts à chaque tick pendant un moment. Le trait Hollow les rend 50 % plus forts.</li>
+      <li><b>Amplificateur</b> : l'ennemi prend plus de dégâts. Il ne peut en avoir <b>qu'un seul</b> à la fois : le premier posé reste, et un autre ne peut pas se poser avant qu'il parte. Le même, posé par un autre perso, marche quand même.</li>
+      <li><b>Marque</b> : ne fait rien seule. Le perso qui l'a posée (ou sa team) s'en sert : lis sa capacité et ses passifs.</li>
+    </ul>
+    <div id="gp-effets"></div>
+  </div>
+
+  <div class="section" id="cc">
+    <h3>CC Lockout : pourquoi un ennemi ne reste pas étourdi pour toujours</h3>
+    <ul class="etapes">
+      <li>Un contrôle (CC), c'est tout ce qui arrête un ennemi ou le fait reculer. Après un <b>Hard CC</b>, l'ennemi est <b>protégé</b> un moment : le même genre de contrôle ne peut plus le toucher.</li>
+      <li>Le temps de protection commence quand le contrôle <b>finit</b>. Pendant ce temps, un contrôle de ce groupe ne se passe pas, mais le reste de l'attaque (dégâts, autres effets) touche quand même.</li>
+      <li>Il y a 3 protections séparées, chacune bloque seulement son groupe.</li>
+    </ul>
+    <div id="gp-cc"></div>
+  </div>
+
+  <div class="section" id="meteo">
+    <h3>Météo</h3>
+    <p>Une météo commence toutes les <b>15 minutes</b> (à l'heure pile, et 15, 30 et 45), pareil sur tous les serveurs, et dure <b>5 minutes</b>. Elle donne un boost à tout le serveur et peut donner ses propres mutations : elles sont tirées avant le tirage normal Gold / Diamond, sur chaque perso que tu invoques.</p>
+    <div class="tableau"><table>
+      <thead><tr><th>Météo</th><th>Chance</th><th>Boosts</th><th>Mutations (chance par tirage)</th></tr></thead>
+      <tbody id="gp-meteo"></tbody>
+    </table></div>
+  </div>
+
+  <div class="section" id="hors-ligne">
+    <h3>Gains hors ligne</h3>
+    <p id="gp-hors-ligne"></p>
+  </div>
+
+  <div class="section" id="ennemis">
+    <h3>Les ennemis</h3>
+    <ul class="etapes">
+      <li>Il y a 3 classes d'ennemis : <b>Basic</b>, <b>Elite</b> et <b>Boss</b>. Les Elites et les Boss ont beaucoup plus de PV et donnent plus.</li>
+      <li id="gp-or"></li>
+      <li>Certaines règles de zone touchent une seule classe : boss avec plus de PV, elites plus rapides… Toutes les règles sont sur la page Monde.</li>
+    </ul>
+  </div>
+
+  <div class="section" id="synergies">
+    <h3>Synergies et liens</h3>
+    <ul class="etapes">
+      <li>Chaque perso a un ou plusieurs <b>tags</b> (sa famille). Une <b>synergie</b> s'allume quand assez de persos <b>différents</b> avec le même tag sont posés dans ta base, en général 3. Deux copies du même perso comptent une seule fois.</li>
+      <li>Chaque perso reçoit son propre effet de la synergie : certains partagent le même, d'autres ont le leur.</li>
+      <li>Un <b>lien</b> (Bond) s'allume quand son partenaire précis est posé aussi. Chacun des deux a son propre effet.</li>
+      <li>Dans la fiche d'un perso du jeu, la condition d'une synergie ou d'un lien devient verte quand elle est remplie. Toutes les familles sont sur la page Index.</li>
+    </ul>
+  </div>
+</section>
+
+<div class="pied">
+  <span>Sources : chiffres officiels du jeu (persos, capacités, traits, mutations, objets, zones, raids, chances, pitié, améliorations, calcul du DPS), Trello officiel (où trouver les persos, images), joueurs de la communauté (tier list, conseils).</span>
+  <span>Mis à jour le 29 novembre 2026 (Update 15).</span>
+  <span>Le DPS affiché a été testé sur 8 vrais persos posés dans le jeu : même chiffre que le jeu.</span>
+  <span>Site de fan, non officiel. Il n'est pas lié aux créateurs de Defeat Anime RNG ni à Roblox.</span>
+  <span>Sur téléphone, ajoute le site à ton écran d'accueil (menu du navigateur, ou bouton Partager puis « Sur l'écran d'accueil ») : il s'ouvre comme une appli, même sans internet. <button type="button" class="btn petit" id="btn-installer" hidden>Installer le site</button></span>
+</div>
+</main>
+
+<div class="voile" id="voile" hidden><div class="fenetre" role="dialog" aria-modal="true" aria-labelledby="fen-titre" id="fenetre"></div></div>
+
+<script src="../donnees/persos.js"></script>
+<script src="../donnees/jeu.js"></script>
+<script src="jeu_fr.js"></script>
+<script src="../commun/js/1_langue.js"></script>
+<script src="../commun/js/2_regles.js"></script>
+<script src="../commun/js/3_calcul.js"></script>
+<script src="../commun/js/4_interface.js"></script>
+<script src="../commun/js/5_fiche.js"></script>
+<script src="../commun/js/6_boosts.js"></script>
+<script src="../commun/js/7_partage.js"></script>
+<script src="../commun/js/8_team.js"></script>
+<script src="../commun/js/8_recherche.js"></script>
+<script src="../commun/pages/gameplay.js"></script>
+<script src="../commun/js/9_demarrage.js"></script>
+</body>
+</html>

@@ -1,0 +1,226 @@
+<!doctype html>
+<html lang="ru-RU" data-langue="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Gameplay · Симулятор Defeat Anime RNG</title>
+<meta name="description" content="Симулятор билдов, конструктор команды и вики по Defeat Anime RNG (фанатский неофициальный сайт).">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Defeat Anime RNG">
+<meta property="og:title" content="Gameplay · Симулятор Defeat Anime RNG">
+<meta property="og:description" content="Симулятор билдов, конструктор команды и вики по Defeat Anime RNG (фанатский неофициальный сайт).">
+<meta property="og:url" content="https://defeatanimerngwiki.netlify.app/ru/gameplay.html">
+<meta property="og:image" content="https://defeatanimerngwiki.netlify.app/commun/apercu.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:locale" content="ru_RU">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#b45309">
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="manifest" href="../manifest.webmanifest">
+<link rel="icon" type="image/png" sizes="192x192" href="../commun/icone-192.png">
+<link rel="apple-touch-icon" href="../commun/icone-180.png">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="DA RNG Wiki">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@500;600;700&family=Inter:wght@400;500;600;700&display=swap">
+<link rel="stylesheet" href="../commun/style.css">
+<link rel="alternate" hreflang="fr-FR" href="../fr/gameplay.html">
+<link rel="alternate" hreflang="en-US" href="../en/gameplay.html">
+<link rel="alternate" hreflang="es-ES" href="../es/gameplay.html">
+<link rel="alternate" hreflang="pt-BR" href="../br/gameplay.html">
+<link rel="alternate" hreflang="pt-PT" href="../pt/gameplay.html">
+<link rel="alternate" hreflang="de-DE" href="../de/gameplay.html">
+<link rel="alternate" hreflang="ru-RU" href="../ru/gameplay.html">
+</head>
+<body>
+<header class="top">
+  <div class="wrap">
+    <div class="marque"><b>Симулятор Defeat Anime RNG</b><span>Update 15 · песочница</span></div>
+    <div class="recherche-site" id="recherche-site" role="search">
+      <button type="button" class="rs-bouton" id="rs-bouton" aria-label="Поиск по сайту"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg></button>
+      <label class="sr" for="rs-champ">Поиск по сайту</label>
+      <input id="rs-champ" type="search" placeholder="Найти юнита, предмет…" autocomplete="off" spellcheck="false" role="combobox" aria-expanded="false" aria-controls="rs-liste" aria-autocomplete="list">
+      <div class="liste-choix rs-liste" id="rs-liste" role="listbox" aria-label="Результаты" hidden></div>
+    </div>
+    <details class="langue" id="langue">
+      <summary><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.5 2.6 3.8 5.6 3.8 9s-1.3 6.4-3.8 9c-2.5-2.6-3.8-5.6-3.8-9S9.5 5.6 12 3z"/></svg><span class="sr">Язык: </span><span id="langue-code">FR</span><svg class="chevron" viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M2.5 4.5 6 8l3.5-3.5"/></svg></summary>
+      <div class="langue-menu" id="langue-menu"></div>
+    </details>
+    <nav class="onglets" aria-label="Страницы вики">
+      <div class="menu-groupe"><button type="button" class="menu-btn" aria-expanded="false" aria-controls="menu-0">Инструменты<svg class="chevron" viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M2.5 4.5 6 8l3.5-3.5"/></svg></button><div class="menu-liste" id="menu-0"><a href="index.html">Симулятор</a><a href="team.html">Конструктор команды</a><a href="collection.html">Мои юниты</a><a href="valeurs.html">Value list и трейд</a></div></div>
+      <div class="menu-groupe"><button type="button" class="menu-btn" aria-expanded="false" aria-controls="menu-1">Юниты<svg class="chevron" viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M2.5 4.5 6 8l3.5-3.5"/></svg></button><div class="menu-liste" id="menu-1"><a href="units.html">Все юниты</a><a href="tierlist.html">Индекс и тир-лист</a><a href="tiers.html">Тир-лист по режимам</a><a href="traits.html">Трейты</a><a href="mutations.html">Мутации</a></div></div>
+      <div class="menu-groupe"><button type="button" class="menu-btn" aria-expanded="false" aria-controls="menu-2">Предметы<svg class="chevron" viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M2.5 4.5 6 8l3.5-3.5"/></svg></button><div class="menu-liste" id="menu-2"><a href="gear.html">Предметы и аксессуары</a><a href="gear.html#caisses">Ящики и капсулы</a><a href="boutiques.html">Магазины и пропуска</a></div></div>
+      <div class="menu-groupe"><button type="button" class="menu-btn" aria-expanded="false" aria-controls="menu-3">Мир<svg class="chevron" viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M2.5 4.5 6 8l3.5-3.5"/></svg></button><div class="menu-liste" id="menu-3"><a href="world.html#zones">Зоны</a><a href="world.html#raids">Рейды</a><a href="world.html#world-raid">World Raid</a><a href="world.html#element-tower">Element Tower</a><a href="world.html#tour-infinie">Infinite Tower</a><a href="world.html#defis">Испытания</a><a href="world.html#quetes">Квесты</a><a href="world.html#codes">Коды</a></div></div>
+      <div class="menu-groupe ici"><button type="button" class="menu-btn" aria-expanded="false" aria-controls="menu-4">Прогресс<svg class="chevron" viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M2.5 4.5 6 8l3.5-3.5"/></svg></button><div class="menu-liste" id="menu-4"><a href="gameplay.html" aria-current="page">Правила игры</a><a href="tree.html">Дерево улучшений</a><a href="prestige.html">Престижи</a></div></div>
+      <a class="menu-seul" href="news.html">Что нового</a>
+    </nav>
+  </div>
+</header>
+
+<main class="wrap">
+
+<section id="vue-gameplay">
+  <div class="vue-tete">
+    <h2>Как устроена игра</h2>
+    <p>Правила игры простыми словами: призывы, урон, криты, кулдауны способностей, стихии, эффекты на врагах, контроль, погода и офлайн-доход. Цифры взяты из игры (Update 15).</p>
+    <nav class="sommaire" aria-label="На этой странице">
+      <a href="#invocations">Призывы</a><a href="#stats">Статы</a><a href="#crits">Криты</a><a href="#recharge">Кулдауны</a><a href="#boss">Боссы, уклонение, выбор цели</a><a href="#elements">Стихии</a><a href="#effets">Эффекты</a><a href="#cc">CC Lockout</a><a href="#meteo">Погода</a><a href="#hors-ligne">Офлайн</a><a href="#ennemis">Враги</a><a href="#synergies">Синергии и связи</a>
+    </nav>
+  </div>
+
+  <div class="section" id="invocations">
+    <h3>Призывы</h3>
+    <ul class="etapes">
+      <li id="gp-chance"></li>
+      <li>Гарант: если ты делаешь слишком много роллов без высокой редкости, следующий ролл даст её тебе (или что-то лучше).</li>
+      <li>Гарант тратится, только когда он действительно даёт тебе юнита. Если тебе повезло получить его раньше, твой счётчик не сбрасывается до 0.</li>
+    </ul>
+    <h4>Wishlist</h4>
+    <ul class="etapes">
+      <li>Для редкостей Secret, Divine и Cosmic можно выбрать 5 юнитов (все 5 мест должны быть заполнены, иначе эта редкость остаётся пустой).</li>
+      <li>Когда ты призываешь юнита этой редкости, с шансом 50 % его заменяет случайный юнит из твоих 5. Значит, у каждого из них на 10 % больше шанса при каждом призыве его редкости.</li>
+      <li>В Wishlist можно добавить только тех юнитов, которых ещё можно призвать.</li>
+    </ul>
+    <div id="gp-wishlist"></div>
+    <div class="tuiles" id="gp-pitie"></div>
+    <p class="aide">У трейтов тоже есть свой гарант: смотри страницу «Трейты».</p>
+  </div>
+
+  <div class="section" id="stats">
+    <h3>Статы юнита</h3>
+    <ul class="etapes">
+      <li><b>DMG</b>: урон обычной атаки.</li>
+      <li><b>SPA</b>: число секунд между атаками. Меньше SPA = больше атак = больше урона.</li>
+      <li><b>DPS</b>: оба стата вместе, примерно урон, который юнит наносит каждую секунду.</li>
+      <li>Каждый юнит наносит урон одного типа: <b>Физический</b> или <b>Магический</b>. Некоторые зоны устойчивы к одному типу: команда другого типа справляется там лучше.</li>
+      <li>Урон считается от базового DMG. Сначала его умножают звёзды, затем трейт, мутация и аксессуары умножают его ещё раз: поэтому бонус ценнее на сильном юните.</li>
+      <li>Улучшение <b>Unit Damage</b> добавляет до +5 % всем юнитам. Синергии, бусты команды и пассивки добавляются сверху, когда они активны.</li>
+      <li>Скорость: трейт с отрицательным SPA, мутация скорости и основной стат <b>Кулдаун</b> аксессуаров снижают SPA. Они перемножаются между собой.</li>
+    </ul>
+  </div>
+
+  <div class="section" id="crits">
+    <h3>Критические удары</h3>
+    <ul class="etapes">
+      <li>Шанс крита: у каждого юнита изначально <b>10 %</b>. Всё остальное <b>складывается</b>: улучшение Crit Chance (до +5 %), трейт, мутация, дополнительный стат <b>Crit Chance</b> аксессуаров (от 5 до 15 %) и баффы других юнитов.</li>
+      <li>Крит проверяется один раз за атаку. Некоторые зоны усложняют криты (Dungeon: −20 %), некоторые юниты в определённые моменты всегда критуют, а <b>сет Berserker</b> полностью убирает криты (ради большего урона).</li>
+      <li>Крит. урон: изначально крит даёт <b>+25 %</b> к урону. Крит. урон трейта, основной стат <b>Crit Damage</b> аксессуаров и баффы других юнитов <b>складываются</b>.</li>
+      <li>Пример: с трейтом на +50 % крит. урона крит наносит <b>×1,75</b> (1 + 25 % + 50 %).</li>
+      <li>Мутации крит. урона (Genius, Blossom) <b>умножают</b> весь крит дополнительно.</li>
+    </ul>
+  </div>
+
+  <div class="section" id="recharge">
+    <h3>Кулдауны способностей</h3>
+    <ul class="etapes">
+      <li>Всё, что сокращает кулдаун способности, <b>складывается</b>: Ability Haste трейта и дополнительный стат <b>Ability CD</b> аксессуаров. Вместе они снижают кулдаун на <b>50 %</b> максимум.</li>
+      <li>Мутации <b>Honored</b> (15 %) и <b>Astral</b> (10 %) не входят в этот лимит: они действуют сверху. Поэтому кулдаун может снизиться на <b>65 %</b> максимум.</li>
+      <li>Некоторые зоны удлиняют все кулдауны (Red Gate: +20 %). Включи <b>Auto Ability</b> — тогда твои юниты будут применять способность, как только она готова.</li>
+    </ul>
+  </div>
+
+  <div class="section" id="boss">
+    <h3>Боссы, уклонение, сопротивления и выбор цели</h3>
+    <ul class="etapes">
+      <li>Некоторые трейты наносят больше урона врагам класса <b>Boss</b> (Awakened: +35 %). Это работает только на боссах, после критов. Сет Pirate добавляет ещё +10 %.</li>
+      <li>В некоторых зонах враги могут <b>уклоняться</b> от обычной атаки: удар ничего не делает, и игра пишет «Dodged». От большинства способностей уклониться нельзя, а враг под безмолвием (Silenced) больше не уклоняется.</li>
+      <li>Некоторые зоны устойчивы к урону типа <b>Физический</b> или <b>Магический</b>: удары этого типа наносят меньше урона. Команда другого типа справляется лучше.</li>
+      <li>У каждого поставленного юнита есть настройка <b>Target</b> в его карточке в игре. Она сохраняется для этого юнита.</li>
+      <li>Юнит не бьёт врага, который и так умрёт от уже летящих ударов: несколько юнитов не тратят атаки впустую на одного и того же врага.</li>
+    </ul>
+  </div>
+
+  <div class="section" id="elements">
+    <h3>Стихии</h3>
+    <p id="gp-elements-txt"></p>
+    <div class="tableau"><table>
+      <thead><tr><th>Стихия</th><th>Побеждает</th><th>Юниты</th></tr></thead>
+      <tbody id="gp-elements"></tbody>
+    </table></div>
+  </div>
+
+  <div class="section" id="effets">
+    <h3>Эффекты на врагах</h3>
+    <ul class="etapes">
+      <li><b>Движение</b> (замедляет, оглушает, замораживает…): если на враге их несколько, считается только самый сильный. Два замедления не складываются.</li>
+      <li><b>Урон со временем</b> (горение, кровотечение, яд…): немного урона каждый тик в течение какого-то времени. Трейт Hollow делает их на 50 % сильнее.</li>
+      <li><b>Усилитель</b>: враг получает больше урона. На нём может быть <b>только один</b> за раз: первый наложенный остаётся, а другой нельзя наложить, пока он не пропадёт. Тот же самый, наложенный другим юнитом, всё равно работает.</li>
+      <li><b>Метка</b>: сама по себе ничего не делает. Ей пользуется юнит, который её поставил (или его команда): читай его способность и пассивки.</li>
+    </ul>
+    <div id="gp-effets"></div>
+  </div>
+
+  <div class="section" id="cc">
+    <h3>CC Lockout: почему враг не остаётся оглушённым навсегда</h3>
+    <ul class="etapes">
+      <li>Контроль (CC) — это всё, что останавливает врага или заставляет его идти назад. После <b>Hard CC</b>, враг <b>защищён</b> на какое-то время: тот же тип контроля больше не может на него подействовать.</li>
+      <li>Время блокировки начинается, когда контроль <b>заканчивается</b>. В это время контроль из этой группы не срабатывает, но остальная часть атаки (урон, другие эффекты) всё равно проходит.</li>
+      <li>Есть 3 отдельные блокировки, каждая блокирует только свою группу.</li>
+    </ul>
+    <div id="gp-cc"></div>
+  </div>
+
+  <div class="section" id="meteo">
+    <h3>Погода</h3>
+    <p>Погода начинается каждые <b>15 минут</b> (в начале каждого часа, а также в 15, 30 и 45 минут), одинаково на всех серверах, и длится <b>5 минут</b>. Она даёт буст всему серверу и может давать свои мутации: они роллятся перед обычным роллом Gold / Diamond на каждом юните, которого ты призываешь.</p>
+    <div class="tableau"><table>
+      <thead><tr><th>Погода</th><th>Шанс</th><th>Бусты</th><th>Мутации (шанс за ролл)</th></tr></thead>
+      <tbody id="gp-meteo"></tbody>
+    </table></div>
+  </div>
+
+  <div class="section" id="hors-ligne">
+    <h3>Офлайн-доход</h3>
+    <p id="gp-hors-ligne"></p>
+  </div>
+
+  <div class="section" id="ennemis">
+    <h3>Враги</h3>
+    <ul class="etapes">
+      <li>Есть 3 класса врагов: <b>Basic</b>, <b>Elite</b> и <b>Boss</b>. У Elite и Boss гораздо больше HP, и они дают больше.</li>
+      <li id="gp-or"></li>
+      <li>Некоторые правила зон действуют только на один класс: боссы с большим HP, более быстрые элиты… Все правила — на странице «Мир».</li>
+    </ul>
+  </div>
+
+  <div class="section" id="synergies">
+    <h3>Синергии и связи</h3>
+    <ul class="etapes">
+      <li>У каждого юнита есть один или несколько <b>тегов</b> (его семья). Каждая <b>синергия</b> включается, когда на твоей базе стоит достаточно <b>разных</b> юнитов с одним и тем же тегом, обычно 3. Две копии одного юнита считаются только один раз.</li>
+      <li>Каждый юнит получает свой эффект от синергии: у одних он общий, у других — свой.</li>
+      <li>Есть ещё <b>связь</b> (Bond): она включается, когда конкретный партнёр юнита тоже стоит на базе. У каждого из двух свой эффект.</li>
+      <li>В карточке юнита в игре условие синергии или связи становится зелёным, когда оно выполнено. Все семьи — на странице «Индекс».</li>
+    </ul>
+  </div>
+</section>
+
+<div class="pied">
+  <span>Источники: официальные цифры игры (юниты, способности, трейты, мутации, предметы, зоны, рейды, шансы, гарант, улучшения, расчёт DPS), официальный Trello (где найти юнитов, картинки), игроки сообщества (тир-лист, советы).</span>
+  <span>Обновлено 29 ноября 2026 г. (Update 15).</span>
+  <span>Отображаемый DPS проверен на 8 настоящих юнитах, поставленных в игре: цифра та же, что и в игре.</span>
+  <span>Фан-сайт, неофициальный. Он не связан ни с создателями Defeat Anime RNG, ни с Roblox.</span>
+  <span>На телефоне добавь сайт на главный экран (меню браузера или кнопка «Поделиться», затем «На экран „Домой“»): он открывается как приложение, даже без интернета. <button type="button" class="btn petit" id="btn-installer" hidden>Установить сайт</button></span>
+</div>
+</main>
+
+<div class="voile" id="voile" hidden><div class="fenetre" role="dialog" aria-modal="true" aria-labelledby="fen-titre" id="fenetre"></div></div>
+
+<script src="../donnees/persos.js"></script>
+<script src="../donnees/jeu.js"></script>
+<script src="textes.js"></script>
+<script src="../commun/js/1_langue.js"></script>
+<script src="../commun/js/2_regles.js"></script>
+<script src="../commun/js/3_calcul.js"></script>
+<script src="../commun/js/4_interface.js"></script>
+<script src="../commun/js/5_fiche.js"></script>
+<script src="../commun/js/6_boosts.js"></script>
+<script src="../commun/js/7_partage.js"></script>
+<script src="../commun/js/8_team.js"></script>
+<script src="../commun/js/8_recherche.js"></script>
+<script src="../commun/pages/gameplay.js"></script>
+<script src="../commun/js/9_demarrage.js"></script>
+</body>
+</html>
